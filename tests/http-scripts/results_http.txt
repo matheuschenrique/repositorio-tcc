@@ -1,0 +1,1744 @@
+🧹 Limpando arquivos .pcap do diretório...
+Arquivo removido: latency1s.pcap
+
+🚀 Executando o cenário: latency1s
+Capturando tráfego TCP para latency1s.pcap...
+Testando latência com intervalo de 1s por 10s (esperando ~10 mensagens)...
+ID: 1, Latência: 0.0972s, Desvio de agenda: 0.0004s
+ID: 2, Latência: 0.1192s, Desvio de agenda: 0.0002s
+ID: 3, Latência: 0.0616s, Desvio de agenda: 0.0002s
+ID: 4, Latência: 0.0658s, Desvio de agenda: 0.0002s
+ID: 5, Latência: 0.0909s, Desvio de agenda: 0.0002s
+ID: 6, Latência: 0.1312s, Desvio de agenda: 0.0001s
+ID: 7, Latência: 0.0355s, Desvio de agenda: 0.0002s
+ID: 8, Latência: 0.0588s, Desvio de agenda: 0.0002s
+ID: 9, Latência: 0.0820s, Desvio de agenda: 0.0002s
+ID: 10, Latência: 0.1075s, Desvio de agenda: 0.0002s
+
+Resultados:
+- Mensagens programadas: 10
+- Mensagens enviadas: 10 (100.0%)
+- Taxa efetiva: 1.10 msg/s
+❌ Mensagens com falha: 0
+
+📊 Análise de tráfego HTTP:
+Mensagens capturadas: 99
+Total de bytes: 9891
+Duração: 8.08 s
+Throughput: 1223.81 bytes/s
+Latência média: 0.0850 s
+Latência mediana: 0.0864 s
+Desvio padrão da latência: 0.0299 s
+✅ Cenário latency1s concluído.
+=========================================
+
+🚀 Executando o cenário: latency200ms
+Capturando tráfego TCP para latency200ms.pcap...
+Testando latência com intervalo de 0.2s por 10s (esperando ~50 mensagens)...
+ID: 11, Latência: 0.1137s, Desvio de agenda: 0.0002s
+ID: 12, Latência: 0.1154s, Desvio de agenda: 0.0002s
+ID: 13, Latência: 0.1204s, Desvio de agenda: 0.0002s
+ID: 14, Latência: 0.1250s, Desvio de agenda: 0.0001s
+ID: 15, Latência: 0.0268s, Desvio de agenda: 0.0002s
+ID: 16, Latência: 0.0316s, Desvio de agenda: 0.0002s
+ID: 17, Latência: 0.0368s, Desvio de agenda: 0.0002s
+ID: 18, Latência: 0.0409s, Desvio de agenda: 0.0001s
+ID: 19, Latência: 0.0451s, Desvio de agenda: 0.0001s
+ID: 20, Latência: 0.0513s, Desvio de agenda: 0.0002s
+ID: 21, Latência: 0.0555s, Desvio de agenda: 0.0001s
+ID: 22, Latência: 0.0619s, Desvio de agenda: 0.0002s
+ID: 23, Latência: 0.0650s, Desvio de agenda: 0.0001s
+ID: 24, Latência: 0.0714s, Desvio de agenda: 0.0002s
+ID: 25, Latência: 0.0740s, Desvio de agenda: 0.0002s
+ID: 26, Latência: 0.0786s, Desvio de agenda: 0.0002s
+ID: 27, Latência: 0.0854s, Desvio de agenda: 0.0002s
+ID: 28, Latência: 0.0883s, Desvio de agenda: 0.0001s
+ID: 29, Latência: 0.0927s, Desvio de agenda: 0.0001s
+ID: 30, Latência: 0.0985s, Desvio de agenda: 0.0002s
+ID: 31, Latência: 0.1038s, Desvio de agenda: 0.0002s
+ID: 32, Latência: 0.1086s, Desvio de agenda: 0.0002s
+ID: 33, Latência: 0.1139s, Desvio de agenda: 0.0002s
+ID: 34, Latência: 0.1190s, Desvio de agenda: 0.0002s
+ID: 35, Latência: 0.1220s, Desvio de agenda: 0.0002s
+ID: 36, Latência: 0.1283s, Desvio de agenda: 0.0002s
+ID: 37, Latência: 0.0984s, Desvio de agenda: 0.0002s
+ID: 38, Latência: 0.0353s, Desvio de agenda: 0.0002s
+ID: 39, Latência: 0.0400s, Desvio de agenda: 0.0001s
+ID: 40, Latência: 0.0442s, Desvio de agenda: 0.0002s
+ID: 41, Latência: 0.0489s, Desvio de agenda: 0.0004s
+ID: 42, Latência: 0.0560s, Desvio de agenda: 0.0004s
+ID: 43, Latência: 0.0584s, Desvio de agenda: 0.0002s
+ID: 44, Latência: 0.0631s, Desvio de agenda: 0.0002s
+ID: 45, Latência: 0.0681s, Desvio de agenda: 0.0001s
+ID: 46, Latência: 0.0722s, Desvio de agenda: 0.0002s
+ID: 47, Latência: 0.0771s, Desvio de agenda: 0.0002s
+ID: 48, Latência: 0.0196s, Desvio de agenda: 0.0002s
+ID: 49, Latência: 0.0867s, Desvio de agenda: 0.0002s
+ID: 50, Latência: 0.0924s, Desvio de agenda: 0.0002s
+ID: 51, Latência: 0.0973s, Desvio de agenda: 0.0002s
+ID: 52, Latência: 0.1024s, Desvio de agenda: 0.0002s
+ID: 53, Latência: 0.1102s, Desvio de agenda: 0.0002s
+ID: 54, Latência: 0.1109s, Desvio de agenda: 0.0002s
+ID: 55, Latência: 0.1179s, Desvio de agenda: 0.0002s
+ID: 56, Latência: 0.1226s, Desvio de agenda: 0.0002s
+ID: 57, Latência: 0.1265s, Desvio de agenda: 0.0001s
+ID: 58, Latência: 0.0292s, Desvio de agenda: 0.0002s
+ID: 59, Latência: 0.0324s, Desvio de agenda: 0.0001s
+ID: 60, Latência: 0.0609s, Desvio de agenda: 0.0002s
+
+Resultados:
+- Mensagens programadas: 50
+- Mensagens enviadas: 50 (100.0%)
+- Taxa efetiva: 5.07 msg/s
+❌ Mensagens com falha: 0
+
+📊 Análise de tráfego HTTP:
+Mensagens capturadas: 507
+Total de bytes: 50726
+Duração: 9.20 s
+Throughput: 5514.23 bytes/s
+Latência média: 0.0789 s
+Latência mediana: 0.0779 s
+Desvio padrão da latência: 0.0324 s
+✅ Cenário latency200ms concluído.
+=========================================
+
+🚀 Executando o cenário: latency100ms
+Capturando tráfego TCP para latency100ms.pcap...
+Testando latência com intervalo de 0.1s por 10s (esperando ~100 mensagens)...
+ID: 61, Latência: 0.1037s, Desvio de agenda: 0.0002s
+ID: 62, Latência: 0.0235s, Desvio de agenda: 0.0004s
+ID: 63, Latência: 0.1098s, Desvio de agenda: 0.0002s
+ID: 64, Latência: 0.0217s, Desvio de agenda: 0.0002s
+ID: 65, Latência: 0.1158s, Desvio de agenda: 0.0002s
+ID: 66, Latência: 0.0249s, Desvio de agenda: 0.0002s
+ID: 67, Latência: 0.1257s, Desvio de agenda: 0.0002s
+ID: 68, Latência: 0.0256s, Desvio de agenda: 0.0004s
+ID: 69, Latência: 0.1272s, Desvio de agenda: 0.0002s
+ID: 70, Latência: 0.0359s, Desvio de agenda: 0.0002s
+ID: 71, Latência: 0.1333s, Desvio de agenda: 0.0001s
+ID: 72, Latência: 0.0409s, Desvio de agenda: 0.0004s
+ID: 73, Latência: 0.0270s, Desvio de agenda: 0.0002s
+ID: 74, Latência: 0.0298s, Desvio de agenda: 0.0004s
+ID: 75, Latência: 0.0324s, Desvio de agenda: 0.0002s
+ID: 76, Latência: 0.0344s, Desvio de agenda: 0.0002s
+ID: 77, Latência: 0.0371s, Desvio de agenda: 0.0002s
+ID: 78, Latência: 0.0513s, Desvio de agenda: 0.0002s
+ID: 79, Latência: 0.0150s, Desvio de agenda: 0.0002s
+ID: 80, Latência: 0.0467s, Desvio de agenda: 0.0002s
+ID: 81, Latência: 0.0169s, Desvio de agenda: 0.0002s
+ID: 82, Latência: 0.0511s, Desvio de agenda: 0.0002s
+ID: 83, Latência: 0.0262s, Desvio de agenda: 0.0002s
+ID: 84, Latência: 0.0530s, Desvio de agenda: 0.0002s
+ID: 85, Latência: 0.0144s, Desvio de agenda: 0.0002s
+ID: 86, Latência: 0.0587s, Desvio de agenda: 0.0002s
+ID: 87, Latência: 0.0159s, Desvio de agenda: 0.0002s
+ID: 88, Latência: 0.0641s, Desvio de agenda: 0.0001s
+ID: 89, Latência: 0.0149s, Desvio de agenda: 0.0001s
+ID: 90, Latência: 0.0702s, Desvio de agenda: 0.0002s
+ID: 91, Latência: 0.0148s, Desvio de agenda: 0.0002s
+ID: 92, Latência: 0.0733s, Desvio de agenda: 0.0002s
+ID: 93, Latência: 0.0154s, Desvio de agenda: 0.0002s
+ID: 94, Latência: 0.0780s, Desvio de agenda: 0.0002s
+ID: 95, Latência: 0.0144s, Desvio de agenda: 0.0002s
+ID: 96, Latência: 0.0826s, Desvio de agenda: 0.0002s
+ID: 97, Latência: 0.0151s, Desvio de agenda: 0.0002s
+ID: 98, Latência: 0.0869s, Desvio de agenda: 0.0002s
+ID: 99, Latência: 0.0146s, Desvio de agenda: 0.0002s
+ID: 100, Latência: 0.0930s, Desvio de agenda: 0.0001s
+ID: 101, Latência: 0.0151s, Desvio de agenda: 0.0002s
+ID: 102, Latência: 0.0972s, Desvio de agenda: 0.0002s
+ID: 103, Latência: 0.0156s, Desvio de agenda: 0.0002s
+ID: 104, Latência: 0.1053s, Desvio de agenda: 0.0002s
+ID: 105, Latência: 0.0224s, Desvio de agenda: 0.0001s
+ID: 106, Latência: 0.1139s, Desvio de agenda: 0.0002s
+ID: 107, Latência: 0.0202s, Desvio de agenda: 0.0002s
+ID: 108, Latência: 0.1265s, Desvio de agenda: 0.0001s
+ID: 109, Latência: 0.0336s, Desvio de agenda: 0.0002s
+ID: 110, Latência: 0.1231s, Desvio de agenda: 0.0002s
+ID: 111, Latência: 0.0261s, Desvio de agenda: 0.0002s
+ID: 112, Latência: 0.1594s, Desvio de agenda: 0.0002s
+ID: 113, Latência: 0.0596s, Desvio de agenda: 0.0002s
+ID: 114, Latência: 0.0185s, Desvio de agenda: 0.0004s
+ID: 115, Latência: 0.1320s, Desvio de agenda: 0.0004s
+ID: 116, Latência: 0.0398s, Desvio de agenda: 0.0002s
+ID: 117, Latência: 0.0311s, Desvio de agenda: 0.0002s
+ID: 118, Latência: 0.0341s, Desvio de agenda: 0.0002s
+ID: 119, Latência: 0.0355s, Desvio de agenda: 0.0002s
+ID: 120, Latência: 0.0377s, Desvio de agenda: 0.0002s
+ID: 121, Latência: 0.0404s, Desvio de agenda: 0.0004s
+ID: 122, Latência: 0.0431s, Desvio de agenda: 0.0002s
+ID: 123, Latência: 0.0193s, Desvio de agenda: 0.0002s
+ID: 124, Latência: 0.0477s, Desvio de agenda: 0.0002s
+ID: 125, Latência: 0.0251s, Desvio de agenda: 0.0002s
+ID: 126, Latência: 0.0536s, Desvio de agenda: 0.0002s
+ID: 127, Latência: 0.0173s, Desvio de agenda: 0.0002s
+ID: 128, Latência: 0.0768s, Desvio de agenda: 0.0002s
+ID: 129, Latência: 0.0386s, Desvio de agenda: 0.0002s
+ID: 130, Latência: 0.0294s, Desvio de agenda: 0.0001s
+ID: 131, Latência: 0.0387s, Desvio de agenda: 0.0002s
+ID: 132, Latência: 0.0664s, Desvio de agenda: 0.0002s
+ID: 133, Latência: 0.0175s, Desvio de agenda: 0.0002s
+ID: 134, Latência: 0.0720s, Desvio de agenda: 0.0002s
+ID: 135, Latência: 0.0159s, Desvio de agenda: 0.0002s
+ID: 136, Latência: 0.0754s, Desvio de agenda: 0.0006s
+ID: 137, Latência: 0.0146s, Desvio de agenda: 0.0002s
+ID: 138, Latência: 0.0810s, Desvio de agenda: 0.0002s
+ID: 139, Latência: 0.0162s, Desvio de agenda: 0.0002s
+ID: 140, Latência: 0.0154s, Desvio de agenda: 0.0002s
+ID: 141, Latência: 0.0172s, Desvio de agenda: 0.0002s
+ID: 142, Latência: 0.0905s, Desvio de agenda: 0.0004s
+ID: 143, Latência: 0.0265s, Desvio de agenda: 0.0002s
+ID: 144, Latência: 0.0949s, Desvio de agenda: 0.0002s
+ID: 145, Latência: 0.0141s, Desvio de agenda: 0.0002s
+ID: 146, Latência: 0.0999s, Desvio de agenda: 0.0002s
+ID: 147, Latência: 0.0170s, Desvio de agenda: 0.0003s
+ID: 148, Latência: 0.1103s, Desvio de agenda: 0.0002s
+ID: 149, Latência: 0.0207s, Desvio de agenda: 0.0001s
+ID: 150, Latência: 0.1127s, Desvio de agenda: 0.0002s
+ID: 151, Latência: 0.0243s, Desvio de agenda: 0.0002s
+ID: 152, Latência: 0.1204s, Desvio de agenda: 0.0002s
+ID: 153, Latência: 0.0272s, Desvio de agenda: 0.0001s
+ID: 154, Latência: 0.0210s, Desvio de agenda: 0.0002s
+ID: 155, Latência: 0.1298s, Desvio de agenda: 0.0002s
+ID: 156, Latência: 0.0314s, Desvio de agenda: 0.0002s
+ID: 157, Latência: 0.1311s, Desvio de agenda: 0.0002s
+ID: 158, Latência: 0.0382s, Desvio de agenda: 0.0001s
+ID: 159, Latência: 0.0294s, Desvio de agenda: 0.0002s
+ID: 160, Latência: 0.0309s, Desvio de agenda: 0.0002s
+ID: 161, Latência: 0.0162s, Desvio de agenda: 0.0002s
+
+Resultados:
+- Mensagens programadas: 100
+- Mensagens enviadas: 101 (101.0%)
+- Taxa efetiva: 10.08 msg/s
+❌ Mensagens com falha: 0
+
+📊 Análise de tráfego HTTP:
+Mensagens capturadas: 1023
+Total de bytes: 102501
+Duração: 9.24 s
+Throughput: 11088.76 bytes/s
+Latência média: 0.0524 s
+Latência mediana: 0.0359 s
+Desvio padrão da latência: 0.0390 s
+✅ Cenário latency100ms concluído.
+=========================================
+
+🚀 Executando o cenário: latency50ms
+Capturando tráfego TCP para latency50ms.pcap...
+Testando latência com intervalo de 0.05s por 10s (esperando ~200 mensagens)...
+ID: 162, Latência: 0.1292s, Desvio de agenda: 0.0002s
+ID: 163, Latência: 0.0859s, Desvio de agenda: 0.0003s
+ID: 164, Latência: 0.0476s, Desvio de agenda: 0.0004s
+ID: 165, Latência: 0.0149s, Desvio de agenda: 0.0001s
+ID: 166, Latência: 0.0187s, Desvio de agenda: 0.0002s
+ID: 167, Latência: 0.0143s, Desvio de agenda: 0.0002s
+ID: 168, Latência: 0.0179s, Desvio de agenda: 0.0002s
+ID: 169, Latência: 0.0151s, Desvio de agenda: 0.0002s
+ID: 170, Latência: 0.0190s, Desvio de agenda: 0.0002s
+ID: 171, Latência: 0.0143s, Desvio de agenda: 0.0002s
+ID: 172, Latência: 0.0280s, Desvio de agenda: 0.0002s
+ID: 173, Latência: 0.0183s, Desvio de agenda: 0.0002s
+ID: 174, Latência: 0.0174s, Desvio de agenda: 0.0002s
+ID: 175, Latência: 0.0153s, Desvio de agenda: 0.0002s
+ID: 176, Latência: 0.0172s, Desvio de agenda: 0.0002s
+ID: 177, Latência: 0.0147s, Desvio de agenda: 0.0001s
+ID: 178, Latência: 0.0159s, Desvio de agenda: 0.0002s
+ID: 179, Latência: 0.0155s, Desvio de agenda: 0.0002s
+ID: 180, Latência: 0.0181s, Desvio de agenda: 0.0002s
+ID: 181, Latência: 0.0150s, Desvio de agenda: 0.0002s
+ID: 182, Latência: 0.0151s, Desvio de agenda: 0.0002s
+ID: 183, Latência: 0.0157s, Desvio de agenda: 0.0002s
+ID: 184, Latência: 0.0169s, Desvio de agenda: 0.0002s
+ID: 185, Latência: 0.0153s, Desvio de agenda: 0.0002s
+ID: 186, Latência: 0.0150s, Desvio de agenda: 0.0002s
+ID: 187, Latência: 0.0164s, Desvio de agenda: 0.0002s
+ID: 188, Latência: 0.0153s, Desvio de agenda: 0.0002s
+ID: 189, Latência: 0.0156s, Desvio de agenda: 0.0002s
+ID: 190, Latência: 0.0183s, Desvio de agenda: 0.0002s
+ID: 191, Latência: 0.0166s, Desvio de agenda: 0.0002s
+ID: 192, Latência: 0.0151s, Desvio de agenda: 0.0002s
+ID: 193, Latência: 0.0168s, Desvio de agenda: 0.0002s
+ID: 194, Latência: 0.0174s, Desvio de agenda: 0.0002s
+ID: 195, Latência: 0.0193s, Desvio de agenda: 0.0002s
+ID: 196, Latência: 0.0143s, Desvio de agenda: 0.0002s
+ID: 197, Latência: 0.0154s, Desvio de agenda: 0.0002s
+ID: 198, Latência: 0.0209s, Desvio de agenda: 0.0001s
+ID: 199, Latência: 0.0210s, Desvio de agenda: 0.0002s
+ID: 200, Latência: 0.0191s, Desvio de agenda: 0.0002s
+ID: 201, Latência: 0.0156s, Desvio de agenda: 0.0002s
+ID: 202, Latência: 0.0190s, Desvio de agenda: 0.0002s
+ID: 203, Latência: 0.0161s, Desvio de agenda: 0.0002s
+ID: 204, Latência: 0.0185s, Desvio de agenda: 0.0002s
+ID: 205, Latência: 0.0173s, Desvio de agenda: 0.0002s
+ID: 206, Latência: 0.0143s, Desvio de agenda: 0.0002s
+ID: 207, Latência: 0.0164s, Desvio de agenda: 0.0002s
+ID: 208, Latência: 0.0138s, Desvio de agenda: 0.0002s
+ID: 209, Latência: 0.0175s, Desvio de agenda: 0.0002s
+ID: 210, Latência: 0.0147s, Desvio de agenda: 0.0002s
+ID: 211, Latência: 0.0174s, Desvio de agenda: 0.0002s
+ID: 212, Latência: 0.0154s, Desvio de agenda: 0.0002s
+ID: 213, Latência: 0.0177s, Desvio de agenda: 0.0002s
+ID: 214, Latência: 0.0154s, Desvio de agenda: 0.0002s
+ID: 215, Latência: 0.0182s, Desvio de agenda: 0.0002s
+ID: 216, Latência: 0.0151s, Desvio de agenda: 0.0002s
+ID: 217, Latência: 0.0155s, Desvio de agenda: 0.0002s
+ID: 218, Latência: 0.0159s, Desvio de agenda: 0.0002s
+ID: 219, Latência: 0.0205s, Desvio de agenda: 0.0002s
+ID: 220, Latência: 0.0157s, Desvio de agenda: 0.0002s
+ID: 221, Latência: 0.0155s, Desvio de agenda: 0.0002s
+ID: 222, Latência: 0.0147s, Desvio de agenda: 0.0002s
+ID: 223, Latência: 0.0145s, Desvio de agenda: 0.0002s
+ID: 224, Latência: 0.0159s, Desvio de agenda: 0.0002s
+ID: 225, Latência: 0.0145s, Desvio de agenda: 0.0002s
+ID: 226, Latência: 0.0159s, Desvio de agenda: 0.0002s
+ID: 227, Latência: 0.0164s, Desvio de agenda: 0.0002s
+ID: 228, Latência: 0.0154s, Desvio de agenda: 0.0002s
+ID: 229, Latência: 0.0307s, Desvio de agenda: 0.0002s
+ID: 230, Latência: 0.0267s, Desvio de agenda: 0.0002s
+ID: 231, Latência: 0.0382s, Desvio de agenda: 0.0001s
+ID: 232, Latência: 0.0372s, Desvio de agenda: 0.0002s
+ID: 233, Latência: 0.0340s, Desvio de agenda: 0.0002s
+ID: 234, Latência: 0.0280s, Desvio de agenda: 0.0002s
+ID: 235, Latência: 0.0298s, Desvio de agenda: 0.0002s
+ID: 236, Latência: 0.0415s, Desvio de agenda: 0.0001s
+ID: 237, Latência: 0.0183s, Desvio de agenda: 0.0001s
+ID: 238, Latência: 0.0148s, Desvio de agenda: 0.0002s
+ID: 239, Latência: 0.0149s, Desvio de agenda: 0.0001s
+ID: 240, Latência: 0.0169s, Desvio de agenda: 0.0002s
+ID: 241, Latência: 0.0224s, Desvio de agenda: 0.0002s
+ID: 242, Latência: 0.0153s, Desvio de agenda: 0.0002s
+ID: 243, Latência: 0.0149s, Desvio de agenda: 0.0002s
+ID: 244, Latência: 0.0178s, Desvio de agenda: 0.0002s
+ID: 245, Latência: 0.0148s, Desvio de agenda: 0.0002s
+ID: 246, Latência: 0.0161s, Desvio de agenda: 0.0002s
+ID: 247, Latência: 0.0149s, Desvio de agenda: 0.0002s
+ID: 248, Latência: 0.0153s, Desvio de agenda: 0.0002s
+ID: 249, Latência: 0.0151s, Desvio de agenda: 0.0002s
+ID: 250, Latência: 0.0209s, Desvio de agenda: 0.0002s
+ID: 251, Latência: 0.0153s, Desvio de agenda: 0.0002s
+ID: 252, Latência: 0.0478s, Desvio de agenda: 0.0002s
+ID: 253, Latência: 0.0148s, Desvio de agenda: 0.0001s
+ID: 254, Latência: 0.0183s, Desvio de agenda: 0.0002s
+ID: 255, Latência: 0.0828s, Desvio de agenda: 0.0002s
+ID: 256, Latência: 0.0398s, Desvio de agenda: 0.0002s
+ID: 257, Latência: 0.0154s, Desvio de agenda: 0.0002s
+ID: 258, Latência: 0.0174s, Desvio de agenda: 0.0002s
+ID: 259, Latência: 0.0142s, Desvio de agenda: 0.0002s
+ID: 260, Latência: 0.0155s, Desvio de agenda: 0.0002s
+ID: 261, Latência: 0.0140s, Desvio de agenda: 0.0002s
+ID: 262, Latência: 0.0154s, Desvio de agenda: 0.0002s
+ID: 263, Latência: 0.0154s, Desvio de agenda: 0.0005s
+ID: 264, Latência: 0.0144s, Desvio de agenda: 0.0002s
+ID: 265, Latência: 0.0160s, Desvio de agenda: 0.0002s
+ID: 266, Latência: 0.0161s, Desvio de agenda: 0.0002s
+ID: 267, Latência: 0.0155s, Desvio de agenda: 0.0002s
+ID: 268, Latência: 0.0226s, Desvio de agenda: 0.0002s
+ID: 269, Latência: 0.0150s, Desvio de agenda: 0.0002s
+ID: 270, Latência: 0.0366s, Desvio de agenda: 0.0002s
+ID: 271, Latência: 0.0163s, Desvio de agenda: 0.0002s
+ID: 272, Latência: 0.0150s, Desvio de agenda: 0.0002s
+ID: 273, Latência: 0.0162s, Desvio de agenda: 0.0002s
+ID: 274, Latência: 0.0166s, Desvio de agenda: 0.0002s
+ID: 275, Latência: 0.0156s, Desvio de agenda: 0.0002s
+ID: 276, Latência: 0.0165s, Desvio de agenda: 0.0002s
+ID: 277, Latência: 0.0155s, Desvio de agenda: 0.0001s
+ID: 278, Latência: 0.0170s, Desvio de agenda: 0.0005s
+ID: 279, Latência: 0.0144s, Desvio de agenda: 0.0001s
+ID: 280, Latência: 0.0150s, Desvio de agenda: 0.0002s
+ID: 281, Latência: 0.0151s, Desvio de agenda: 0.0002s
+ID: 282, Latência: 0.0160s, Desvio de agenda: 0.0002s
+ID: 283, Latência: 0.0151s, Desvio de agenda: 0.0002s
+ID: 284, Latência: 0.0169s, Desvio de agenda: 0.0002s
+ID: 285, Latência: 0.0161s, Desvio de agenda: 0.0002s
+ID: 286, Latência: 0.0195s, Desvio de agenda: 0.0002s
+ID: 287, Latência: 0.0164s, Desvio de agenda: 0.0002s
+ID: 288, Latência: 0.0146s, Desvio de agenda: 0.0002s
+ID: 289, Latência: 0.0164s, Desvio de agenda: 0.0002s
+ID: 290, Latência: 0.0156s, Desvio de agenda: 0.0002s
+ID: 291, Latência: 0.0160s, Desvio de agenda: 0.0002s
+ID: 292, Latência: 0.0150s, Desvio de agenda: 0.0002s
+ID: 293, Latência: 0.0176s, Desvio de agenda: 0.0002s
+ID: 294, Latência: 0.0150s, Desvio de agenda: 0.0002s
+ID: 295, Latência: 0.0171s, Desvio de agenda: 0.0002s
+ID: 296, Latência: 0.0157s, Desvio de agenda: 0.0002s
+ID: 297, Latência: 0.0206s, Desvio de agenda: 0.0002s
+ID: 298, Latência: 0.0155s, Desvio de agenda: 0.0002s
+ID: 299, Latência: 0.0174s, Desvio de agenda: 0.0002s
+ID: 300, Latência: 0.0146s, Desvio de agenda: 0.0002s
+ID: 301, Latência: 0.0172s, Desvio de agenda: 0.0002s
+ID: 302, Latência: 0.0153s, Desvio de agenda: 0.0002s
+ID: 303, Latência: 0.0176s, Desvio de agenda: 0.0002s
+ID: 304, Latência: 0.0154s, Desvio de agenda: 0.0002s
+ID: 305, Latência: 0.0154s, Desvio de agenda: 0.0002s
+ID: 306, Latência: 0.0143s, Desvio de agenda: 0.0002s
+ID: 307, Latência: 0.0142s, Desvio de agenda: 0.0002s
+ID: 308, Latência: 0.0144s, Desvio de agenda: 0.0002s
+ID: 309, Latência: 0.0152s, Desvio de agenda: 0.0002s
+ID: 310, Latência: 0.0153s, Desvio de agenda: 0.0002s
+ID: 311, Latência: 0.0156s, Desvio de agenda: 0.0002s
+ID: 312, Latência: 0.0149s, Desvio de agenda: 0.0002s
+ID: 313, Latência: 0.0149s, Desvio de agenda: 0.0002s
+ID: 314, Latência: 0.0172s, Desvio de agenda: 0.0002s
+ID: 315, Latência: 0.0184s, Desvio de agenda: 0.0002s
+ID: 316, Latência: 0.0154s, Desvio de agenda: 0.0002s
+ID: 317, Latência: 0.0155s, Desvio de agenda: 0.0002s
+ID: 318, Latência: 0.0180s, Desvio de agenda: 0.0002s
+ID: 319, Latência: 0.0169s, Desvio de agenda: 0.0002s
+ID: 320, Latência: 0.0151s, Desvio de agenda: 0.0001s
+ID: 321, Latência: 0.0170s, Desvio de agenda: 0.0002s
+ID: 322, Latência: 0.0168s, Desvio de agenda: 0.0002s
+ID: 323, Latência: 0.0360s, Desvio de agenda: 0.0002s
+ID: 324, Latência: 0.0199s, Desvio de agenda: 0.0002s
+ID: 325, Latência: 0.0178s, Desvio de agenda: 0.0002s
+ID: 326, Latência: 0.0157s, Desvio de agenda: 0.0002s
+ID: 327, Latência: 0.0143s, Desvio de agenda: 0.0002s
+ID: 328, Latência: 0.0167s, Desvio de agenda: 0.0002s
+ID: 329, Latência: 0.0152s, Desvio de agenda: 0.0002s
+ID: 330, Latência: 0.0153s, Desvio de agenda: 0.0002s
+ID: 331, Latência: 0.0144s, Desvio de agenda: 0.0002s
+ID: 332, Latência: 0.0158s, Desvio de agenda: 0.0002s
+ID: 333, Latência: 0.0143s, Desvio de agenda: 0.0002s
+ID: 334, Latência: 0.0152s, Desvio de agenda: 0.0002s
+ID: 335, Latência: 0.0164s, Desvio de agenda: 0.0002s
+ID: 336, Latência: 0.0181s, Desvio de agenda: 0.0002s
+ID: 337, Latência: 0.0156s, Desvio de agenda: 0.0002s
+ID: 338, Latência: 0.0167s, Desvio de agenda: 0.0002s
+ID: 339, Latência: 0.0153s, Desvio de agenda: 0.0002s
+ID: 340, Latência: 0.0209s, Desvio de agenda: 0.0002s
+ID: 341, Latência: 0.0145s, Desvio de agenda: 0.0002s
+ID: 342, Latência: 0.0189s, Desvio de agenda: 0.0002s
+ID: 343, Latência: 0.0139s, Desvio de agenda: 0.0002s
+ID: 344, Latência: 0.0178s, Desvio de agenda: 0.0002s
+ID: 345, Latência: 0.0153s, Desvio de agenda: 0.0002s
+ID: 346, Latência: 0.0164s, Desvio de agenda: 0.0002s
+ID: 347, Latência: 0.0174s, Desvio de agenda: 0.0002s
+ID: 348, Latência: 0.0147s, Desvio de agenda: 0.0002s
+ID: 349, Latência: 0.0155s, Desvio de agenda: 0.0002s
+ID: 350, Latência: 0.0143s, Desvio de agenda: 0.0002s
+ID: 351, Latência: 0.0162s, Desvio de agenda: 0.0002s
+ID: 352, Latência: 0.0155s, Desvio de agenda: 0.0002s
+ID: 353, Latência: 0.0154s, Desvio de agenda: 0.0002s
+ID: 354, Latência: 0.0168s, Desvio de agenda: 0.0002s
+ID: 355, Latência: 0.0222s, Desvio de agenda: 0.0002s
+ID: 356, Latência: 0.0143s, Desvio de agenda: 0.0002s
+ID: 357, Latência: 0.0155s, Desvio de agenda: 0.0002s
+ID: 358, Latência: 0.0141s, Desvio de agenda: 0.0002s
+ID: 359, Latência: 0.0160s, Desvio de agenda: 0.0002s
+ID: 360, Latência: 0.0149s, Desvio de agenda: 0.0002s
+ID: 361, Latência: 0.0152s, Desvio de agenda: 0.0002s
+ID: 362, Latência: 0.0212s, Desvio de agenda: 0.0002s
+
+Resultados:
+- Mensagens programadas: 200
+- Mensagens enviadas: 201 (100.5%)
+- Taxa efetiva: 20.06 msg/s
+❌ Mensagens com falha: 0
+
+📊 Análise de tráfego HTTP:
+Mensagens capturadas: 2047
+Total de bytes: 205224
+Duração: 9.27 s
+Throughput: 22139.92 bytes/s
+Latência média: 0.0189 s
+Latência mediana: 0.0158 s
+Desvio padrão da latência: 0.0117 s
+✅ Cenário latency50ms concluído.
+=========================================
+
+🚀 Executando o cenário: larger_payload_1
+Capturando tráfego TCP para larger_payload_1.pcap...
+Testando payload maior de 128 bytes com intervalo de 1 segundos por 10 segundos...
+Mensagem ID: 363, Latência: 0.2225 segundos
+Mensagem ID: 364, Latência: 0.0387 segundos
+Mensagem ID: 365, Latência: 0.0616 segundos
+Mensagem ID: 366, Latência: 0.0850 segundos
+Mensagem ID: 367, Latência: 0.1085 segundos
+Mensagem ID: 368, Latência: 0.0311 segundos
+Mensagem ID: 369, Latência: 0.0526 segundos
+Mensagem ID: 370, Latência: 0.0757 segundos
+Mensagem ID: 371, Latência: 0.0983 segundos
+Mensagem ID: 372, Latência: 0.0494 segundos
+❌ Mensagens com falha: 0
+
+📊 Análise de tráfego HTTP:
+Mensagens capturadas: 110
+Total de bytes: 12380
+Duração: 9.06 s
+Throughput: 1366.36 bytes/s
+Latência média: 0.0823 s
+Latência mediana: 0.0686 s
+Desvio padrão da latência: 0.0553 s
+✅ Cenário larger_payload_1 concluído.
+=========================================
+
+🚀 Executando o cenário: larger_payload_2
+Capturando tráfego TCP para larger_payload_2.pcap...
+Testando payload maior de 256 bytes com intervalo de 1 segundos por 10 segundos...
+Mensagem ID: 373, Latência: 0.0554 segundos
+Mensagem ID: 374, Latência: 0.0776 segundos
+Mensagem ID: 375, Latência: 0.1126 segundos
+Mensagem ID: 376, Latência: 0.1231 segundos
+Mensagem ID: 377, Latência: 0.0447 segundos
+Mensagem ID: 378, Latência: 0.0720 segundos
+Mensagem ID: 379, Latência: 0.0913 segundos
+Mensagem ID: 380, Latência: 0.1144 segundos
+Mensagem ID: 381, Latência: 0.0385 segundos
+Mensagem ID: 382, Latência: 0.0560 segundos
+❌ Mensagens com falha: 0
+
+📊 Análise de tráfego HTTP:
+Mensagens capturadas: 110
+Total de bytes: 13660
+Duração: 9.07 s
+Throughput: 1506.41 bytes/s
+Latência média: 0.0786 s
+Latência mediana: 0.0748 s
+Desvio padrão da latência: 0.0306 s
+✅ Cenário larger_payload_2 concluído.
+=========================================
+
+🚀 Executando o cenário: larger_payload_3
+Capturando tráfego TCP para larger_payload_3.pcap...
+Testando payload maior de 512 bytes com intervalo de 1 segundos por 10 segundos...
+Mensagem ID: 383, Latência: 0.0917 segundos
+Mensagem ID: 384, Latência: 0.1153 segundos
+Mensagem ID: 385, Latência: 0.0346 segundos
+Mensagem ID: 386, Latência: 0.0589 segundos
+Mensagem ID: 387, Latência: 0.0805 segundos
+Mensagem ID: 388, Latência: 0.1034 segundos
+Mensagem ID: 389, Latência: 0.1274 segundos
+Mensagem ID: 390, Latência: 0.0502 segundos
+Mensagem ID: 391, Latência: 0.0715 segundos
+Mensagem ID: 392, Latência: 0.0945 segundos
+❌ Mensagens com falha: 0
+
+📊 Análise de tráfego HTTP:
+Mensagens capturadas: 110
+Total de bytes: 16220
+Duração: 9.11 s
+Throughput: 1781.31 bytes/s
+Latência média: 0.0828 s
+Latência mediana: 0.0861 s
+Desvio padrão da latência: 0.0294 s
+✅ Cenário larger_payload_3 concluído.
+=========================================
+
+🚀 Executando o cenário: larger_payload_4
+Capturando tráfego TCP para larger_payload_4.pcap...
+Testando payload maior de 1024 bytes com intervalo de 1 segundos por 10 segundos...
+Mensagem ID: 393, Latência: 0.0305 segundos
+Mensagem ID: 394, Latência: 0.0547 segundos
+Mensagem ID: 395, Latência: 0.0765 segundos
+Mensagem ID: 396, Latência: 0.1008 segundos
+Mensagem ID: 397, Latência: 0.1229 segundos
+Mensagem ID: 398, Latência: 0.0435 segundos
+Mensagem ID: 399, Latência: 0.0664 segundos
+Mensagem ID: 400, Latência: 0.0907 segundos
+Mensagem ID: 401, Latência: 0.1175 segundos
+Mensagem ID: 402, Latência: 0.0349 segundos
+❌ Mensagens com falha: 0
+
+📊 Análise de tráfego HTTP:
+Mensagens capturadas: 110
+Total de bytes: 21350
+Duração: 9.05 s
+Throughput: 2360.18 bytes/s
+Latência média: 0.0738 s
+Latência mediana: 0.0714 s
+Desvio padrão da latência: 0.0334 s
+✅ Cenário larger_payload_4 concluído.
+=========================================
+
+🚀 Executando o cenário: larger_payload_5
+Capturando tráfego TCP para larger_payload_5.pcap...
+Testando payload maior de 2048 bytes com intervalo de 1 segundos por 10 segundos...
+Mensagem ID: 403, Latência: 0.0714 segundos
+Mensagem ID: 404, Latência: 0.0928 segundos
+Mensagem ID: 405, Latência: 0.1386 segundos
+Mensagem ID: 406, Latência: 0.0372 segundos
+Mensagem ID: 407, Latência: 0.0601 segundos
+Mensagem ID: 408, Latência: 0.0813 segundos
+Mensagem ID: 409, Latência: 0.1041 segundos
+Mensagem ID: 410, Latência: 0.1281 segundos
+Mensagem ID: 411, Latência: 0.0480 segundos
+Mensagem ID: 412, Latência: 0.0714 segundos
+❌ Mensagens com falha: 0
+
+📊 Análise de tráfego HTTP:
+Mensagens capturadas: 143
+Total de bytes: 33988
+Duração: 9.09 s
+Throughput: 3740.58 bytes/s
+Latência média: 0.0833 s
+Latência mediana: 0.0764 s
+Desvio padrão da latência: 0.0330 s
+✅ Cenário larger_payload_5 concluído.
+=========================================
+
+🚀 Executando o cenário: scalability
+Capturando tráfego TCP para scalability.pcap...
+Testando escalabilidade de 10 a 70 RPS com passo de 10 por 10 segundos...
+Testando com 10 RPS...
+Testando latência com intervalo de 0.5s por 10s (esperando ~20 mensagens)...
+Testando latência com intervalo de 0.5s por 10s (esperando ~20 mensagens)...
+Testando latência com intervalo de 0.5s por 10s (esperando ~20 mensagens)...
+Testando latência com intervalo de 0.5s por 10s (esperando ~20 mensagens)...
+Testando latência com intervalo de 0.5s por 10s (esperando ~20 mensagens)...
+ID: 413, Latência: 0.1289s, Desvio de agenda: 0.0004s
+ID: 414, Latência: 0.1353s, Desvio de agenda: 0.0020s
+ID: 415, Latência: 0.1432s, Desvio de agenda: 0.0017s
+ID: 416, Latência: 0.1490s, Desvio de agenda: 0.0013s
+ID: 417, Latência: 0.1578s, Desvio de agenda: 0.0009s
+ID: 418, Latência: 0.1306s, Desvio de agenda: 0.0002s
+ID: 419, Latência: 0.1370s, Desvio de agenda: 0.0017s
+ID: 420, Latência: 0.1445s, Desvio de agenda: 0.0015s
+ID: 421, Latência: 0.1497s, Desvio de agenda: 0.0014s
+ID: 422, Latência: 0.1593s, Desvio de agenda: 0.0014s
+ID: 423, Latência: 0.1738s, Desvio de agenda: 0.0002s
+ID: 424, Latência: 0.1940s, Desvio de agenda: 0.0016s
+ID: 425, Latência: 0.1949s, Desvio de agenda: 0.0013s
+ID: 426, Latência: 0.1937s, Desvio de agenda: 0.0012s
+ID: 427, Latência: 0.1931s, Desvio de agenda: 0.0013s
+ID: 428, Latência: 0.0544s, Desvio de agenda: 0.0002s
+ID: 429, Latência: 0.0679s, Desvio de agenda: 0.0017s
+ID: 431, Latência: 0.0668s, Desvio de agenda: 0.0004s
+ID: 430, Latência: 0.0708s, Desvio de agenda: 0.0014s
+ID: 432, Latência: 0.0890s, Desvio de agenda: 0.0017s
+ID: 434, Latência: 0.1074s, Desvio de agenda: 0.0003s
+ID: 433, Latência: 0.1229s, Desvio de agenda: 0.0002s
+ID: 435, Latência: 0.1211s, Desvio de agenda: 0.0013s
+ID: 436, Latência: 0.1258s, Desvio de agenda: 0.0014s
+ID: 437, Latência: 0.1399s, Desvio de agenda: 0.0003s
+ID: 438, Latência: 0.0783s, Desvio de agenda: 0.0001s
+ID: 439, Latência: 0.0844s, Desvio de agenda: 0.0016s
+ID: 440, Latência: 0.0920s, Desvio de agenda: 0.0014s
+ID: 441, Latência: 0.1005s, Desvio de agenda: 0.0014s
+ID: 442, Latência: 0.1087s, Desvio de agenda: 0.0013s
+ID: 444, Latência: 0.1288s, Desvio de agenda: 0.0003s
+ID: 443, Latência: 0.1335s, Desvio de agenda: 0.0002s
+ID: 445, Latência: 0.1359s, Desvio de agenda: 0.0014s
+ID: 446, Latência: 0.1345s, Desvio de agenda: 0.0014s
+ID: 447, Latência: 0.1347s, Desvio de agenda: 0.0015s
+ID: 448, Latência: 0.1011s, Desvio de agenda: 0.0002s
+ID: 449, Latência: 0.1068s, Desvio de agenda: 0.0017s
+ID: 450, Latência: 0.1143s, Desvio de agenda: 0.0013s
+ID: 452, Latência: 0.1240s, Desvio de agenda: 0.0003s
+ID: 451, Latência: 0.1271s, Desvio de agenda: 0.0014s
+ID: 453, Latência: 0.1960s, Desvio de agenda: 0.0002s
+ID: 454, Latência: 0.2136s, Desvio de agenda: 0.0017s
+ID: 455, Latência: 0.2213s, Desvio de agenda: 0.0014s
+ID: 456, Latência: 0.2272s, Desvio de agenda: 0.0013s
+ID: 457, Latência: 0.2351s, Desvio de agenda: 0.0015s
+ID: 459, Latência: 0.1222s, Desvio de agenda: 0.0003s
+ID: 458, Latência: 0.1627s, Desvio de agenda: 0.0002s
+ID: 461, Latência: 0.1620s, Desvio de agenda: 0.0001s
+ID: 460, Latência: 0.1636s, Desvio de agenda: 0.0002s
+ID: 462, Latência: 0.1672s, Desvio de agenda: 0.0001s
+ID: 463, Latência: 0.1548s, Desvio de agenda: 0.0002s
+ID: 464, Latência: 0.1568s, Desvio de agenda: 0.0017s
+ID: 466, Latência: 0.1547s, Desvio de agenda: 0.0013s
+ID: 465, Latência: 0.1579s, Desvio de agenda: 0.0015s
+ID: 467, Latência: 0.1555s, Desvio de agenda: 0.0015s
+ID: 468, Latência: 0.1491s, Desvio de agenda: 0.0002s
+ID: 469, Latência: 0.1566s, Desvio de agenda: 0.0017s
+ID: 471, Latência: 0.1610s, Desvio de agenda: 0.0015s
+ID: 470, Latência: 0.2086s, Desvio de agenda: 0.0015s
+ID: 472, Latência: 0.2063s, Desvio de agenda: 0.0015s
+ID: 473, Latência: 0.0578s, Desvio de agenda: 0.0002s
+ID: 474, Latência: 0.0688s, Desvio de agenda: 0.0016s
+ID: 475, Latência: 0.0682s, Desvio de agenda: 0.0013s
+ID: 476, Latência: 0.0804s, Desvio de agenda: 0.0013s
+ID: 477, Latência: 0.0863s, Desvio de agenda: 0.0014s
+ID: 478, Latência: 0.0707s, Desvio de agenda: 0.0001s
+ID: 479, Latência: 0.0771s, Desvio de agenda: 0.0010s
+ID: 480, Latência: 0.0844s, Desvio de agenda: 0.0009s
+ID: 481, Latência: 0.0922s, Desvio de agenda: 0.0009s
+ID: 482, Latência: 0.1014s, Desvio de agenda: 0.0008s
+ID: 483, Latência: 0.0813s, Desvio de agenda: 0.0002s
+ID: 484, Latência: 0.0900s, Desvio de agenda: 0.0017s
+ID: 485, Latência: 0.0955s, Desvio de agenda: 0.0014s
+ID: 486, Latência: 0.1033s, Desvio de agenda: 0.0013s
+ID: 487, Latência: 0.1106s, Desvio de agenda: 0.0013s
+ID: 488, Latência: 0.0940s, Desvio de agenda: 0.0002s
+ID: 489, Latência: 0.1019s, Desvio de agenda: 0.0015s
+ID: 490, Latência: 0.1071s, Desvio de agenda: 0.0013s
+ID: 491, Latência: 0.1157s, Desvio de agenda: 0.0013s
+ID: 492, Latência: 0.1393s, Desvio de agenda: 0.0014s
+ID: 493, Latência: 0.1062s, Desvio de agenda: 0.0002s
+ID: 494, Latência: 0.1120s, Desvio de agenda: 0.0017s
+ID: 495, Latência: 0.1187s, Desvio de agenda: 0.0014s
+ID: 496, Latência: 0.1234s, Desvio de agenda: 0.0015s
+ID: 497, Latência: 0.1315s, Desvio de agenda: 0.0015s
+ID: 498, Latência: 0.1172s, Desvio de agenda: 0.0001s
+ID: 499, Latência: 0.1256s, Desvio de agenda: 0.0009s
+ID: 500, Latência: 0.1505s, Desvio de agenda: 0.0008s
+ID: 501, Latência: 0.1499s, Desvio de agenda: 0.0001s
+ID: 502, Latência: 0.1526s, Desvio de agenda: 0.0001s
+ID: 503, Latência: 0.1404s, Desvio de agenda: 0.0002s
+ID: 505, Latência: 0.1457s, Desvio de agenda: 0.0014s
+ID: 504, Latência: 0.1560s, Desvio de agenda: 0.0018s
+ID: 506, Latência: 0.1748s, Desvio de agenda: 0.0015s
+ID: 507, Latência: 0.1736s, Desvio de agenda: 0.0015s
+ID: 508, Latência: 0.1470s, Desvio de agenda: 0.0002s
+
+Resultados:
+- Mensagens programadas: 20
+- Mensagens enviadas: 20 (100.0%)
+- Taxa efetiva: 2.07 msg/s
+ID: 509, Latência: 0.1540s, Desvio de agenda: 0.0017s
+
+Resultados:
+- Mensagens programadas: 20
+- Mensagens enviadas: 20 (100.0%)
+- Taxa efetiva: 2.07 msg/s
+ID: 511, Latência: 0.1627s, Desvio de agenda: 0.0001s
+
+Resultados:
+- Mensagens programadas: 20
+- Mensagens enviadas: 20 (100.0%)
+- Taxa efetiva: 2.07 msg/s
+ID: 512, Latência: 0.1635s, Desvio de agenda: 0.0002s
+
+Resultados:
+- Mensagens programadas: 20
+- Mensagens enviadas: 20 (100.0%)
+- Taxa efetiva: 2.07 msg/s
+ID: 510, Latência: 0.1782s, Desvio de agenda: 0.0014s
+
+Resultados:
+- Mensagens programadas: 20
+- Mensagens enviadas: 20 (100.0%)
+- Taxa efetiva: 2.07 msg/s
+Testando com 20 RPS...
+Testando latência com intervalo de 0.25s por 10s (esperando ~40 mensagens)...
+Testando latência com intervalo de 0.25s por 10s (esperando ~40 mensagens)...
+Testando latência com intervalo de 0.25s por 10s (esperando ~40 mensagens)...
+Testando latência com intervalo de 0.25s por 10s (esperando ~40 mensagens)...
+Testando latência com intervalo de 0.25s por 10s (esperando ~40 mensagens)...
+ID: 513, Latência: 0.0435s, Desvio de agenda: 0.0002s
+ID: 514, Latência: 0.0514s, Desvio de agenda: 0.0007s
+ID: 515, Latência: 0.0559s, Desvio de agenda: 0.0021s
+ID: 516, Latência: 0.0663s, Desvio de agenda: 0.0006s
+ID: 517, Latência: 0.0695s, Desvio de agenda: 0.0017s
+ID: 518, Latência: 0.1199s, Desvio de agenda: 0.0001s
+ID: 519, Latência: 0.1287s, Desvio de agenda: 0.0001s
+ID: 520, Latência: 0.1298s, Desvio de agenda: 0.0012s
+ID: 521, Latência: 0.1421s, Desvio de agenda: 0.0006s
+ID: 522, Latência: 0.1512s, Desvio de agenda: 0.0001s
+ID: 523, Latência: 0.0755s, Desvio de agenda: 0.0002s
+ID: 524, Latência: 0.0806s, Desvio de agenda: 0.0001s
+ID: 525, Latência: 0.0914s, Desvio de agenda: 0.0011s
+ID: 526, Latência: 0.0928s, Desvio de agenda: 0.0005s
+ID: 527, Latência: 0.1245s, Desvio de agenda: 0.0001s
+ID: 528, Latência: 0.1391s, Desvio de agenda: 0.0002s
+ID: 529, Latência: 0.1400s, Desvio de agenda: 0.0001s
+ID: 530, Latência: 0.1391s, Desvio de agenda: 0.0011s
+ID: 531, Latência: 0.1527s, Desvio de agenda: 0.0005s
+ID: 532, Latência: 0.1597s, Desvio de agenda: 0.0001s
+ID: 533, Latência: 0.0942s, Desvio de agenda: 0.0002s
+ID: 534, Latência: 0.1005s, Desvio de agenda: 0.0001s
+ID: 535, Latência: 0.1076s, Desvio de agenda: 0.0012s
+ID: 536, Latência: 0.1222s, Desvio de agenda: 0.0006s
+ID: 537, Latência: 0.1214s, Desvio de agenda: 0.0001s
+ID: 538, Latência: 0.1420s, Desvio de agenda: 0.0002s
+ID: 539, Latência: 0.1497s, Desvio de agenda: 0.0001s
+ID: 540, Latência: 0.1567s, Desvio de agenda: 0.0010s
+ID: 541, Latência: 0.1655s, Desvio de agenda: 0.0004s
+ID: 542, Latência: 0.1760s, Desvio de agenda: 0.0001s
+ID: 543, Latência: 0.0993s, Desvio de agenda: 0.0002s
+ID: 544, Latência: 0.1070s, Desvio de agenda: 0.0001s
+ID: 545, Latência: 0.1128s, Desvio de agenda: 0.0011s
+ID: 546, Latência: 0.1215s, Desvio de agenda: 0.0006s
+ID: 547, Latência: 0.1334s, Desvio de agenda: 0.0001s
+ID: 548, Latência: 0.0537s, Desvio de agenda: 0.0002s
+ID: 549, Latência: 0.0612s, Desvio de agenda: 0.0001s
+ID: 550, Latência: 0.0665s, Desvio de agenda: 0.0011s
+ID: 551, Latência: 0.0737s, Desvio de agenda: 0.0005s
+ID: 552, Latência: 0.0878s, Desvio de agenda: 0.0001s
+ID: 553, Latência: 0.1241s, Desvio de agenda: 0.0002s
+ID: 554, Latência: 0.1231s, Desvio de agenda: 0.0002s
+ID: 555, Latência: 0.1225s, Desvio de agenda: 0.0012s
+ID: 556, Latência: 0.1221s, Desvio de agenda: 0.0006s
+ID: 557, Latência: 0.1545s, Desvio de agenda: 0.0001s
+ID: 558, Latência: 0.0649s, Desvio de agenda: 0.0002s
+ID: 559, Latência: 0.0716s, Desvio de agenda: 0.0001s
+ID: 560, Latência: 0.0784s, Desvio de agenda: 0.0011s
+ID: 561, Latência: 0.0871s, Desvio de agenda: 0.0005s
+ID: 562, Latência: 0.1319s, Desvio de agenda: 0.0001s
+ID: 563, Latência: 0.1229s, Desvio de agenda: 0.0002s
+ID: 564, Latência: 0.1307s, Desvio de agenda: 0.0001s
+ID: 565, Latência: 0.1376s, Desvio de agenda: 0.0011s
+ID: 566, Latência: 0.1455s, Desvio de agenda: 0.0004s
+ID: 567, Latência: 0.1523s, Desvio de agenda: 0.0001s
+ID: 568, Latência: 0.0795s, Desvio de agenda: 0.0001s
+ID: 569, Latência: 0.0847s, Desvio de agenda: 0.0001s
+ID: 570, Latência: 0.0920s, Desvio de agenda: 0.0010s
+ID: 571, Latência: 0.0975s, Desvio de agenda: 0.0004s
+ID: 572, Latência: 0.1048s, Desvio de agenda: 0.0001s
+ID: 573, Latência: 0.1402s, Desvio de agenda: 0.0001s
+ID: 574, Latência: 0.1386s, Desvio de agenda: 0.0001s
+ID: 575, Latência: 0.1521s, Desvio de agenda: 0.0006s
+ID: 576, Latência: 0.1533s, Desvio de agenda: 0.0001s
+ID: 577, Latência: 0.1637s, Desvio de agenda: 0.0001s
+ID: 578, Latência: 0.2030s, Desvio de agenda: 0.0002s
+ID: 579, Latência: 0.2020s, Desvio de agenda: 0.0001s
+ID: 580, Latência: 0.2027s, Desvio de agenda: 0.0011s
+ID: 581, Latência: 0.2040s, Desvio de agenda: 0.0004s
+ID: 582, Latência: 0.2037s, Desvio de agenda: 0.0001s
+ID: 583, Latência: 0.0414s, Desvio de agenda: 0.0002s
+ID: 584, Latência: 0.0476s, Desvio de agenda: 0.0001s
+ID: 585, Latência: 0.0534s, Desvio de agenda: 0.0011s
+ID: 586, Latência: 0.0620s, Desvio de agenda: 0.0004s
+ID: 587, Latência: 0.0681s, Desvio de agenda: 0.0002s
+ID: 588, Latência: 0.1032s, Desvio de agenda: 0.0002s
+ID: 589, Latência: 0.1086s, Desvio de agenda: 0.0001s
+ID: 590, Latência: 0.1153s, Desvio de agenda: 0.0011s
+ID: 591, Latência: 0.1209s, Desvio de agenda: 0.0005s
+ID: 592, Latência: 0.1288s, Desvio de agenda: 0.0001s
+ID: 593, Latência: 0.0569s, Desvio de agenda: 0.0002s
+ID: 594, Latência: 0.0627s, Desvio de agenda: 0.0001s
+ID: 595, Latência: 0.0703s, Desvio de agenda: 0.0012s
+ID: 596, Latência: 0.0772s, Desvio de agenda: 0.0006s
+ID: 597, Latência: 0.0924s, Desvio de agenda: 0.0001s
+ID: 598, Latência: 0.1108s, Desvio de agenda: 0.0002s
+ID: 599, Latência: 0.1180s, Desvio de agenda: 0.0001s
+ID: 600, Latência: 0.1257s, Desvio de agenda: 0.0010s
+ID: 601, Latência: 0.1313s, Desvio de agenda: 0.0004s
+ID: 602, Latência: 0.1386s, Desvio de agenda: 0.0001s
+ID: 603, Latência: 0.0703s, Desvio de agenda: 0.0002s
+ID: 604, Latência: 0.0702s, Desvio de agenda: 0.0002s
+ID: 605, Latência: 0.0818s, Desvio de agenda: 0.0011s
+ID: 606, Latência: 0.0873s, Desvio de agenda: 0.0006s
+ID: 607, Latência: 0.0959s, Desvio de agenda: 0.0001s
+ID: 609, Latência: 0.1370s, Desvio de agenda: 0.0001s
+ID: 608, Latência: 0.1391s, Desvio de agenda: 0.0002s
+ID: 610, Latência: 0.1370s, Desvio de agenda: 0.0011s
+ID: 611, Latência: 0.1362s, Desvio de agenda: 0.0005s
+ID: 612, Latência: 0.1346s, Desvio de agenda: 0.0001s
+ID: 613, Latência: 0.0811s, Desvio de agenda: 0.0002s
+ID: 614, Latência: 0.0804s, Desvio de agenda: 0.0001s
+ID: 615, Latência: 0.0807s, Desvio de agenda: 0.0012s
+ID: 616, Latência: 0.1007s, Desvio de agenda: 0.0007s
+ID: 617, Latência: 0.1030s, Desvio de agenda: 0.0001s
+ID: 618, Latência: 0.1437s, Desvio de agenda: 0.0002s
+ID: 619, Latência: 0.1421s, Desvio de agenda: 0.0001s
+ID: 620, Latência: 0.1517s, Desvio de agenda: 0.0012s
+ID: 621, Latência: 0.1609s, Desvio de agenda: 0.0005s
+ID: 622, Latência: 0.1686s, Desvio de agenda: 0.0001s
+ID: 623, Latência: 0.0991s, Desvio de agenda: 0.0002s
+ID: 624, Latência: 0.0982s, Desvio de agenda: 0.0001s
+ID: 625, Latência: 0.1106s, Desvio de agenda: 0.0011s
+ID: 626, Latência: 0.1160s, Desvio de agenda: 0.0004s
+ID: 627, Latência: 0.1248s, Desvio de agenda: 0.0001s
+ID: 628, Latência: 0.1543s, Desvio de agenda: 0.0002s
+ID: 629, Latência: 0.1532s, Desvio de agenda: 0.0001s
+ID: 630, Latência: 0.1704s, Desvio de agenda: 0.0012s
+ID: 631, Latência: 0.1697s, Desvio de agenda: 0.0006s
+ID: 632, Latência: 0.1779s, Desvio de agenda: 0.0001s
+ID: 633, Latência: 0.1055s, Desvio de agenda: 0.0002s
+ID: 634, Latência: 0.1107s, Desvio de agenda: 0.0001s
+ID: 635, Latência: 0.1284s, Desvio de agenda: 0.0012s
+ID: 636, Latência: 0.1281s, Desvio de agenda: 0.0006s
+ID: 637, Latência: 0.1278s, Desvio de agenda: 0.0001s
+ID: 638, Latência: 0.0592s, Desvio de agenda: 0.0002s
+ID: 639, Latência: 0.0670s, Desvio de agenda: 0.0001s
+ID: 640, Latência: 0.0725s, Desvio de agenda: 0.0010s
+ID: 641, Latência: 0.0805s, Desvio de agenda: 0.0004s
+ID: 642, Latência: 0.0893s, Desvio de agenda: 0.0001s
+ID: 643, Latência: 0.1157s, Desvio de agenda: 0.0002s
+ID: 644, Latência: 0.1230s, Desvio de agenda: 0.0001s
+ID: 645, Latência: 0.1290s, Desvio de agenda: 0.0012s
+ID: 646, Latência: 0.1374s, Desvio de agenda: 0.0007s
+ID: 647, Latência: 0.1442s, Desvio de agenda: 0.0001s
+ID: 648, Latência: 0.0711s, Desvio de agenda: 0.0002s
+ID: 649, Latência: 0.0773s, Desvio de agenda: 0.0001s
+ID: 650, Latência: 0.0858s, Desvio de agenda: 0.0013s
+ID: 651, Latência: 0.0919s, Desvio de agenda: 0.0007s
+ID: 652, Latência: 0.0993s, Desvio de agenda: 0.0001s
+ID: 653, Latência: 0.1285s, Desvio de agenda: 0.0001s
+ID: 654, Latência: 0.1355s, Desvio de agenda: 0.0001s
+ID: 655, Latência: 0.1456s, Desvio de agenda: 0.0012s
+ID: 656, Latência: 0.1474s, Desvio de agenda: 0.0002s
+ID: 657, Latência: 0.1567s, Desvio de agenda: 0.0001s
+ID: 658, Latência: 0.0830s, Desvio de agenda: 0.0002s
+ID: 659, Latência: 0.0892s, Desvio de agenda: 0.0001s
+ID: 660, Latência: 0.0977s, Desvio de agenda: 0.0010s
+ID: 661, Latência: 0.1032s, Desvio de agenda: 0.0004s
+ID: 662, Latência: 0.1159s, Desvio de agenda: 0.0001s
+ID: 663, Latência: 0.1457s, Desvio de agenda: 0.0002s
+ID: 664, Latência: 0.1446s, Desvio de agenda: 0.0001s
+ID: 665, Latência: 0.1526s, Desvio de agenda: 0.0012s
+ID: 666, Latência: 0.1638s, Desvio de agenda: 0.0006s
+ID: 667, Latência: 0.1646s, Desvio de agenda: 0.0001s
+ID: 668, Latência: 0.1080s, Desvio de agenda: 0.0002s
+ID: 669, Latência: 0.1126s, Desvio de agenda: 0.0002s
+ID: 670, Latência: 0.1200s, Desvio de agenda: 0.0012s
+ID: 671, Latência: 0.1309s, Desvio de agenda: 0.0006s
+ID: 672, Latência: 0.1307s, Desvio de agenda: 0.0001s
+ID: 673, Latência: 0.0482s, Desvio de agenda: 0.0002s
+ID: 674, Latência: 0.0554s, Desvio de agenda: 0.0002s
+ID: 675, Latência: 0.0636s, Desvio de agenda: 0.0013s
+ID: 676, Latência: 0.0701s, Desvio de agenda: 0.0007s
+ID: 677, Latência: 0.0773s, Desvio de agenda: 0.0001s
+ID: 678, Latência: 0.1087s, Desvio de agenda: 0.0002s
+ID: 679, Latência: 0.1136s, Desvio de agenda: 0.0001s
+ID: 680, Latência: 0.1209s, Desvio de agenda: 0.0012s
+ID: 681, Latência: 0.1263s, Desvio de agenda: 0.0007s
+ID: 682, Latência: 0.1348s, Desvio de agenda: 0.0001s
+ID: 683, Latência: 0.0677s, Desvio de agenda: 0.0002s
+ID: 684, Latência: 0.0669s, Desvio de agenda: 0.0001s
+ID: 685, Latência: 0.0758s, Desvio de agenda: 0.0011s
+ID: 686, Latência: 0.0833s, Desvio de agenda: 0.0006s
+ID: 687, Latência: 0.0907s, Desvio de agenda: 0.0001s
+ID: 688, Latência: 0.1191s, Desvio de agenda: 0.0002s
+ID: 689, Latência: 0.1242s, Desvio de agenda: 0.0001s
+ID: 690, Latência: 0.1314s, Desvio de agenda: 0.0012s
+ID: 691, Latência: 0.1389s, Desvio de agenda: 0.0006s
+ID: 692, Latência: 0.1491s, Desvio de agenda: 0.0001s
+ID: 693, Latência: 0.0753s, Desvio de agenda: 0.0001s
+ID: 694, Latência: 0.0811s, Desvio de agenda: 0.0001s
+ID: 695, Latência: 0.0913s, Desvio de agenda: 0.0012s
+ID: 696, Latência: 0.0940s, Desvio de agenda: 0.0007s
+ID: 697, Latência: 0.1042s, Desvio de agenda: 0.0001s
+ID: 698, Latência: 0.1292s, Desvio de agenda: 0.0002s
+ID: 699, Latência: 0.1367s, Desvio de agenda: 0.0001s
+ID: 700, Latência: 0.1433s, Desvio de agenda: 0.0012s
+ID: 701, Latência: 0.1506s, Desvio de agenda: 0.0006s
+ID: 702, Latência: 0.1595s, Desvio de agenda: 0.0001s
+ID: 703, Latência: 0.0841s, Desvio de agenda: 0.0002s
+ID: 704, Latência: 0.0913s, Desvio de agenda: 0.0001s
+ID: 705, Latência: 0.0987s, Desvio de agenda: 0.0011s
+ID: 706, Latência: 0.1059s, Desvio de agenda: 0.0005s
+ID: 707, Latência: 0.1134s, Desvio de agenda: 0.0001s
+ID: 708, Latência: 0.1428s, Desvio de agenda: 0.0002s
+
+Resultados:
+- Mensagens programadas: 40
+- Mensagens enviadas: 40 (100.0%)
+- Taxa efetiva: 4.04 msg/s
+ID: 709, Latência: 0.1476s, Desvio de agenda: 0.0001s
+
+Resultados:
+- Mensagens programadas: 40
+- Mensagens enviadas: 40 (100.0%)
+- Taxa efetiva: 4.04 msg/s
+ID: 710, Latência: 0.1566s, Desvio de agenda: 0.0012s
+
+Resultados:
+- Mensagens programadas: 40
+- Mensagens enviadas: 40 (100.0%)
+- Taxa efetiva: 4.04 msg/s
+ID: 711, Latência: 0.1630s, Desvio de agenda: 0.0006s
+
+Resultados:
+- Mensagens programadas: 40
+- Mensagens enviadas: 40 (100.0%)
+- Taxa efetiva: 4.03 msg/s
+ID: 712, Latência: 0.1713s, Desvio de agenda: 0.0002s
+
+Resultados:
+- Mensagens programadas: 40
+- Mensagens enviadas: 40 (100.0%)
+- Taxa efetiva: 4.03 msg/s
+Testando com 30 RPS...
+Testando latência com intervalo de 0.16666666666666666s por 10s (esperando ~60 mensagens)...
+Testando latência com intervalo de 0.16666666666666666s por 10s (esperando ~60 mensagens)...
+Testando latência com intervalo de 0.16666666666666666s por 10s (esperando ~60 mensagens)...
+Testando latência com intervalo de 0.16666666666666666s por 10s (esperando ~60 mensagens)...
+Testando latência com intervalo de 0.16666666666666666s por 10s (esperando ~60 mensagens)...
+ID: 713, Latência: 0.0435s, Desvio de agenda: 0.0002s
+ID: 714, Latência: 0.0591s, Desvio de agenda: 0.0003s
+ID: 715, Latência: 0.0582s, Desvio de agenda: 0.0003s
+ID: 716, Latência: 0.0574s, Desvio de agenda: 0.0003s
+ID: 717, Latência: 0.0820s, Desvio de agenda: 0.0001s
+ID: 718, Latência: 0.1121s, Desvio de agenda: 0.0001s
+ID: 719, Latência: 0.1187s, Desvio de agenda: 0.0001s
+ID: 720, Latência: 0.1269s, Desvio de agenda: 0.0001s
+ID: 721, Latência: 0.1338s, Desvio de agenda: 0.0002s
+ID: 722, Latência: 0.1416s, Desvio de agenda: 0.0005s
+ID: 723, Latência: 0.0401s, Desvio de agenda: 0.0001s
+ID: 724, Latência: 0.0482s, Desvio de agenda: 0.0001s
+ID: 725, Latência: 0.0542s, Desvio de agenda: 0.0001s
+ID: 726, Latência: 0.0614s, Desvio de agenda: 0.0006s
+ID: 727, Latência: 0.0682s, Desvio de agenda: 0.0017s
+ID: 728, Latência: 0.0800s, Desvio de agenda: 0.0002s
+ID: 729, Latência: 0.0809s, Desvio de agenda: 0.0001s
+ID: 730, Latência: 0.0912s, Desvio de agenda: 0.0001s
+ID: 731, Latência: 0.0987s, Desvio de agenda: 0.0001s
+ID: 732, Latência: 0.1065s, Desvio de agenda: 0.0003s
+ID: 733, Latência: 0.1168s, Desvio de agenda: 0.0002s
+ID: 734, Latência: 0.1238s, Desvio de agenda: 0.0001s
+ID: 735, Latência: 0.1313s, Desvio de agenda: 0.0001s
+ID: 736, Latência: 0.1373s, Desvio de agenda: 0.0002s
+ID: 737, Latência: 0.1450s, Desvio de agenda: 0.0005s
+ID: 738, Latência: 0.0412s, Desvio de agenda: 0.0001s
+ID: 739, Latência: 0.0489s, Desvio de agenda: 0.0001s
+ID: 740, Latência: 0.0549s, Desvio de agenda: 0.0001s
+ID: 741, Latência: 0.0624s, Desvio de agenda: 0.0004s
+ID: 742, Latência: 0.0725s, Desvio de agenda: 0.0008s
+ID: 743, Latência: 0.0445s, Desvio de agenda: 0.0002s
+ID: 744, Latência: 0.0432s, Desvio de agenda: 0.0001s
+ID: 745, Latência: 0.0546s, Desvio de agenda: 0.0001s
+ID: 746, Latência: 0.0635s, Desvio de agenda: 0.0004s
+ID: 747, Latência: 0.0725s, Desvio de agenda: 0.0010s
+ID: 748, Latência: 0.1284s, Desvio de agenda: 0.0001s
+ID: 749, Latência: 0.1361s, Desvio de agenda: 0.0001s
+ID: 750, Latência: 0.1412s, Desvio de agenda: 0.0001s
+ID: 751, Latência: 0.1489s, Desvio de agenda: 0.0001s
+ID: 752, Latência: 0.1548s, Desvio de agenda: 0.0003s
+ID: 753, Latência: 0.0417s, Desvio de agenda: 0.0002s
+ID: 754, Latência: 0.0554s, Desvio de agenda: 0.0001s
+ID: 755, Latência: 0.0627s, Desvio de agenda: 0.0001s
+ID: 756, Latência: 0.0696s, Desvio de agenda: 0.0002s
+ID: 757, Latência: 0.0751s, Desvio de agenda: 0.0005s
+ID: 758, Latência: 0.1037s, Desvio de agenda: 0.0002s
+ID: 759, Latência: 0.1116s, Desvio de agenda: 0.0001s
+ID: 760, Latência: 0.1169s, Desvio de agenda: 0.0001s
+ID: 761, Latência: 0.1250s, Desvio de agenda: 0.0003s
+ID: 762, Latência: 0.1311s, Desvio de agenda: 0.0006s
+ID: 763, Latência: 0.0406s, Desvio de agenda: 0.0002s
+ID: 764, Latência: 0.0474s, Desvio de agenda: 0.0002s
+ID: 765, Latência: 0.0525s, Desvio de agenda: 0.0001s
+ID: 766, Latência: 0.0610s, Desvio de agenda: 0.0004s
+ID: 767, Latência: 0.0739s, Desvio de agenda: 0.0011s
+ID: 768, Latência: 0.0779s, Desvio de agenda: 0.0002s
+ID: 769, Latência: 0.0826s, Desvio de agenda: 0.0001s
+ID: 770, Latência: 0.0898s, Desvio de agenda: 0.0001s
+ID: 771, Latência: 0.0977s, Desvio de agenda: 0.0002s
+ID: 772, Latência: 0.1057s, Desvio de agenda: 0.0004s
+ID: 773, Latência: 0.1157s, Desvio de agenda: 0.0002s
+ID: 774, Latência: 0.1205s, Desvio de agenda: 0.0001s
+ID: 775, Latência: 0.1285s, Desvio de agenda: 0.0001s
+ID: 776, Latência: 0.1343s, Desvio de agenda: 0.0002s
+ID: 777, Latência: 0.1421s, Desvio de agenda: 0.0005s
+ID: 778, Latência: 0.0462s, Desvio de agenda: 0.0002s
+ID: 779, Latência: 0.0465s, Desvio de agenda: 0.0001s
+ID: 780, Latência: 0.0557s, Desvio de agenda: 0.0001s
+ID: 781, Latência: 0.0634s, Desvio de agenda: 0.0003s
+ID: 782, Latência: 0.0694s, Desvio de agenda: 0.0009s
+ID: 783, Latência: 0.0892s, Desvio de agenda: 0.0002s
+ID: 784, Latência: 0.1034s, Desvio de agenda: 0.0001s
+ID: 785, Latência: 0.1018s, Desvio de agenda: 0.0001s
+ID: 786, Latência: 0.1117s, Desvio de agenda: 0.0002s
+ID: 787, Latência: 0.1194s, Desvio de agenda: 0.0005s
+ID: 788, Latência: 0.0400s, Desvio de agenda: 0.0002s
+ID: 789, Latência: 0.0455s, Desvio de agenda: 0.0001s
+ID: 790, Latência: 0.0549s, Desvio de agenda: 0.0001s
+ID: 791, Latência: 0.0605s, Desvio de agenda: 0.0002s
+ID: 792, Latência: 0.0678s, Desvio de agenda: 0.0007s
+ID: 793, Latência: 0.0678s, Desvio de agenda: 0.0002s
+ID: 794, Latência: 0.0667s, Desvio de agenda: 0.0001s
+ID: 795, Latência: 0.0996s, Desvio de agenda: 0.0001s
+ID: 796, Latência: 0.0993s, Desvio de agenda: 0.0002s
+ID: 797, Latência: 0.0997s, Desvio de agenda: 0.0003s
+ID: 798, Latência: 0.0408s, Desvio de agenda: 0.0002s
+ID: 799, Latência: 0.0463s, Desvio de agenda: 0.0001s
+ID: 800, Latência: 0.0534s, Desvio de agenda: 0.0001s
+ID: 801, Latência: 0.0679s, Desvio de agenda: 0.0002s
+ID: 802, Latência: 0.0684s, Desvio de agenda: 0.0005s
+ID: 803, Latência: 0.1405s, Desvio de agenda: 0.0002s
+ID: 804, Latência: 0.1455s, Desvio de agenda: 0.0001s
+ID: 805, Latência: 0.1535s, Desvio de agenda: 0.0001s
+ID: 806, Latência: 0.1606s, Desvio de agenda: 0.0002s
+ID: 807, Latência: 0.1717s, Desvio de agenda: 0.0005s
+ID: 808, Latência: 0.0510s, Desvio de agenda: 0.0001s
+ID: 809, Latência: 0.0559s, Desvio de agenda: 0.0002s
+ID: 810, Latência: 0.0638s, Desvio de agenda: 0.0004s
+ID: 811, Latência: 0.0687s, Desvio de agenda: 0.0010s
+ID: 812, Latência: 0.0754s, Desvio de agenda: 0.0020s
+ID: 813, Latência: 0.1828s, Desvio de agenda: 0.0001s
+ID: 814, Latência: 0.1840s, Desvio de agenda: 0.0001s
+ID: 815, Latência: 0.1841s, Desvio de agenda: 0.0001s
+ID: 816, Latência: 0.1827s, Desvio de agenda: 0.0004s
+ID: 817, Latência: 0.1831s, Desvio de agenda: 0.0007s
+ID: 818, Latência: 0.0668s, Desvio de agenda: 0.0006s
+ID: 819, Latência: 0.0727s, Desvio de agenda: 0.0003s
+ID: 821, Latência: 0.0925s, Desvio de agenda: 0.0008s
+ID: 820, Latência: 0.0944s, Desvio de agenda: 0.0003s
+ID: 822, Latência: 0.0916s, Desvio de agenda: 0.0013s
+ID: 823, Latência: 0.0876s, Desvio de agenda: 0.0002s
+ID: 824, Latência: 0.0942s, Desvio de agenda: 0.0001s
+ID: 825, Latência: 0.0998s, Desvio de agenda: 0.0001s
+ID: 826, Latência: 0.1129s, Desvio de agenda: 0.0002s
+ID: 827, Latência: 0.1146s, Desvio de agenda: 0.0005s
+ID: 828, Latência: 0.0742s, Desvio de agenda: 0.0002s
+ID: 829, Latência: 0.0786s, Desvio de agenda: 0.0001s
+ID: 830, Latência: 0.0900s, Desvio de agenda: 0.0002s
+ID: 831, Latência: 0.0914s, Desvio de agenda: 0.0003s
+ID: 832, Latência: 0.1026s, Desvio de agenda: 0.0006s
+ID: 833, Latência: 0.0546s, Desvio de agenda: 0.0001s
+ID: 834, Latência: 0.0633s, Desvio de agenda: 0.0007s
+ID: 835, Latência: 0.0638s, Desvio de agenda: 0.0004s
+ID: 836, Latência: 0.0777s, Desvio de agenda: 0.0005s
+ID: 837, Latência: 0.0844s, Desvio de agenda: 0.0008s
+ID: 838, Latência: 0.0949s, Desvio de agenda: 0.0002s
+ID: 839, Latência: 0.1027s, Desvio de agenda: 0.0001s
+ID: 840, Latência: 0.1077s, Desvio de agenda: 0.0001s
+ID: 841, Latência: 0.1230s, Desvio de agenda: 0.0001s
+ID: 842, Latência: 0.1222s, Desvio de agenda: 0.0005s
+ID: 843, Latência: 0.0396s, Desvio de agenda: 0.0002s
+ID: 844, Latência: 0.0483s, Desvio de agenda: 0.0002s
+ID: 845, Latência: 0.0534s, Desvio de agenda: 0.0001s
+ID: 846, Latência: 0.0640s, Desvio de agenda: 0.0003s
+ID: 847, Latência: 0.0655s, Desvio de agenda: 0.0008s
+ID: 848, Latência: 0.0729s, Desvio de agenda: 0.0002s
+ID: 849, Latência: 0.0802s, Desvio de agenda: 0.0001s
+ID: 850, Latência: 0.0859s, Desvio de agenda: 0.0001s
+ID: 851, Latência: 0.0930s, Desvio de agenda: 0.0003s
+ID: 852, Latência: 0.1018s, Desvio de agenda: 0.0006s
+ID: 853, Latência: 0.0421s, Desvio de agenda: 0.0002s
+ID: 854, Latência: 0.0473s, Desvio de agenda: 0.0001s
+ID: 855, Latência: 0.0573s, Desvio de agenda: 0.0001s
+ID: 856, Latência: 0.0576s, Desvio de agenda: 0.0004s
+ID: 857, Latência: 0.0748s, Desvio de agenda: 0.0008s
+ID: 861, Latência: 0.1836s, Desvio de agenda: 0.0002s
+ID: 862, Latência: 0.1832s, Desvio de agenda: 0.0006s
+ID: 860, Latência: 0.1864s, Desvio de agenda: 0.0001s
+ID: 859, Latência: 0.1885s, Desvio de agenda: 0.0001s
+ID: 858, Latência: 0.1902s, Desvio de agenda: 0.0001s
+ID: 864, Latência: 0.0723s, Desvio de agenda: 0.0001s
+ID: 863, Latência: 0.0746s, Desvio de agenda: 0.0001s
+ID: 867, Latência: 0.0925s, Desvio de agenda: 0.0006s
+ID: 865, Latência: 0.0954s, Desvio de agenda: 0.0001s
+ID: 866, Latência: 0.0943s, Desvio de agenda: 0.0001s
+ID: 868, Latência: 0.0553s, Desvio de agenda: 0.0002s
+ID: 869, Latência: 0.0721s, Desvio de agenda: 0.0001s
+ID: 870, Latência: 0.0722s, Desvio de agenda: 0.0001s
+ID: 871, Latência: 0.0877s, Desvio de agenda: 0.0003s
+ID: 872, Latência: 0.1068s, Desvio de agenda: 0.0005s
+ID: 873, Latência: 0.0664s, Desvio de agenda: 0.0001s
+ID: 874, Latência: 0.1043s, Desvio de agenda: 0.0001s
+ID: 875, Latência: 0.1031s, Desvio de agenda: 0.0001s
+ID: 876, Latência: 0.1024s, Desvio de agenda: 0.0002s
+ID: 877, Latência: 0.1032s, Desvio de agenda: 0.0001s
+ID: 878, Latência: 0.0420s, Desvio de agenda: 0.0002s
+ID: 879, Latência: 0.0431s, Desvio de agenda: 0.0001s
+ID: 880, Latência: 0.0577s, Desvio de agenda: 0.0001s
+ID: 881, Latência: 0.0637s, Desvio de agenda: 0.0003s
+ID: 882, Latência: 0.0709s, Desvio de agenda: 0.0007s
+ID: 883, Latência: 0.1349s, Desvio de agenda: 0.0002s
+ID: 884, Latência: 0.1403s, Desvio de agenda: 0.0001s
+ID: 885, Latência: 0.1474s, Desvio de agenda: 0.0001s
+ID: 886, Latência: 0.1555s, Desvio de agenda: 0.0003s
+ID: 887, Latência: 0.1696s, Desvio de agenda: 0.0006s
+ID: 888, Latência: 0.0472s, Desvio de agenda: 0.0001s
+ID: 889, Latência: 0.0544s, Desvio de agenda: 0.0001s
+ID: 890, Latência: 0.0605s, Desvio de agenda: 0.0001s
+ID: 891, Latência: 0.0681s, Desvio de agenda: 0.0007s
+ID: 892, Latência: 0.0772s, Desvio de agenda: 0.0005s
+ID: 893, Latência: 0.1090s, Desvio de agenda: 0.0002s
+ID: 894, Latência: 0.1166s, Desvio de agenda: 0.0001s
+ID: 895, Latência: 0.1243s, Desvio de agenda: 0.0001s
+ID: 896, Latência: 0.1275s, Desvio de agenda: 0.0003s
+ID: 897, Latência: 0.1391s, Desvio de agenda: 0.0006s
+ID: 898, Latência: 0.0404s, Desvio de agenda: 0.0002s
+ID: 899, Latência: 0.0472s, Desvio de agenda: 0.0001s
+ID: 900, Latência: 0.0538s, Desvio de agenda: 0.0002s
+ID: 902, Latência: 0.0566s, Desvio de agenda: 0.0013s
+ID: 901, Latência: 0.0739s, Desvio de agenda: 0.0009s
+ID: 903, Latência: 0.0995s, Desvio de agenda: 0.0002s
+ID: 904, Latência: 0.0982s, Desvio de agenda: 0.0001s
+ID: 905, Latência: 0.0971s, Desvio de agenda: 0.0001s
+ID: 906, Latência: 0.0967s, Desvio de agenda: 0.0003s
+ID: 907, Latência: 0.0959s, Desvio de agenda: 0.0006s
+ID: 908, Latência: 0.0418s, Desvio de agenda: 0.0002s
+ID: 909, Latência: 0.0509s, Desvio de agenda: 0.0001s
+ID: 910, Latência: 0.0521s, Desvio de agenda: 0.0001s
+ID: 911, Latência: 0.0642s, Desvio de agenda: 0.0002s
+ID: 912, Latência: 0.0703s, Desvio de agenda: 0.0004s
+ID: 913, Latência: 0.0575s, Desvio de agenda: 0.0002s
+ID: 914, Latência: 0.0648s, Desvio de agenda: 0.0001s
+ID: 915, Latência: 0.0730s, Desvio de agenda: 0.0001s
+ID: 916, Latência: 0.0789s, Desvio de agenda: 0.0002s
+ID: 917, Latência: 0.0870s, Desvio de agenda: 0.0005s
+ID: 918, Latência: 0.0948s, Desvio de agenda: 0.0002s
+ID: 919, Latência: 0.1006s, Desvio de agenda: 0.0001s
+ID: 920, Latência: 0.1087s, Desvio de agenda: 0.0001s
+ID: 921, Latência: 0.1142s, Desvio de agenda: 0.0002s
+ID: 922, Latência: 0.1180s, Desvio de agenda: 0.0005s
+ID: 923, Latência: 0.0393s, Desvio de agenda: 0.0002s
+ID: 924, Latência: 0.0478s, Desvio de agenda: 0.0001s
+ID: 925, Latência: 0.0549s, Desvio de agenda: 0.0001s
+ID: 926, Latência: 0.0603s, Desvio de agenda: 0.0003s
+ID: 927, Latência: 0.0660s, Desvio de agenda: 0.0007s
+ID: 928, Latência: 0.0653s, Desvio de agenda: 0.0002s
+ID: 929, Latência: 0.0686s, Desvio de agenda: 0.0001s
+ID: 930, Latência: 0.0776s, Desvio de agenda: 0.0001s
+ID: 931, Latência: 0.0860s, Desvio de agenda: 0.0002s
+ID: 932, Latência: 0.0954s, Desvio de agenda: 0.0005s
+ID: 933, Latência: 0.0950s, Desvio de agenda: 0.0002s
+ID: 934, Latência: 0.1282s, Desvio de agenda: 0.0001s
+ID: 935, Latência: 0.1269s, Desvio de agenda: 0.0001s
+ID: 936, Latência: 0.1273s, Desvio de agenda: 0.0004s
+ID: 937, Latência: 0.1268s, Desvio de agenda: 0.0008s
+ID: 938, Latência: 0.0420s, Desvio de agenda: 0.0002s
+ID: 939, Latência: 0.0478s, Desvio de agenda: 0.0001s
+ID: 940, Latência: 0.0552s, Desvio de agenda: 0.0001s
+ID: 941, Latência: 0.0606s, Desvio de agenda: 0.0003s
+ID: 942, Latência: 0.0775s, Desvio de agenda: 0.0006s
+ID: 943, Latência: 0.0804s, Desvio de agenda: 0.0002s
+ID: 944, Latência: 0.0872s, Desvio de agenda: 0.0001s
+ID: 946, Latência: 0.0928s, Desvio de agenda: 0.0002s
+ID: 945, Latência: 0.1026s, Desvio de agenda: 0.0001s
+ID: 947, Latência: 0.1115s, Desvio de agenda: 0.0004s
+ID: 948, Latência: 0.0411s, Desvio de agenda: 0.0002s
+ID: 949, Latência: 0.0434s, Desvio de agenda: 0.0001s
+ID: 950, Latência: 0.0677s, Desvio de agenda: 0.0001s
+ID: 951, Latência: 0.0664s, Desvio de agenda: 0.0003s
+ID: 952, Latência: 0.0664s, Desvio de agenda: 0.0006s
+ID: 953, Latência: 0.0534s, Desvio de agenda: 0.0002s
+ID: 954, Latência: 0.0608s, Desvio de agenda: 0.0001s
+ID: 955, Latência: 0.0651s, Desvio de agenda: 0.0001s
+ID: 956, Latência: 0.0731s, Desvio de agenda: 0.0003s
+ID: 957, Latência: 0.0988s, Desvio de agenda: 0.0006s
+ID: 958, Latência: 0.0946s, Desvio de agenda: 0.0002s
+ID: 959, Latência: 0.0996s, Desvio de agenda: 0.0001s
+ID: 960, Latência: 0.1094s, Desvio de agenda: 0.0001s
+ID: 961, Latência: 0.1140s, Desvio de agenda: 0.0003s
+ID: 962, Latência: 0.1232s, Desvio de agenda: 0.0006s
+ID: 963, Latência: 0.0431s, Desvio de agenda: 0.0002s
+ID: 964, Latência: 0.0437s, Desvio de agenda: 0.0002s
+ID: 965, Latência: 0.0543s, Desvio de agenda: 0.0001s
+ID: 966, Latência: 0.0613s, Desvio de agenda: 0.0004s
+ID: 967, Latência: 0.0693s, Desvio de agenda: 0.0009s
+ID: 968, Latência: 0.0659s, Desvio de agenda: 0.0002s
+ID: 969, Latência: 0.0729s, Desvio de agenda: 0.0001s
+ID: 970, Latência: 0.0794s, Desvio de agenda: 0.0001s
+ID: 971, Latência: 0.0845s, Desvio de agenda: 0.0003s
+ID: 972, Latência: 0.0934s, Desvio de agenda: 0.0005s
+ID: 973, Latência: 0.1029s, Desvio de agenda: 0.0002s
+ID: 974, Latência: 0.1102s, Desvio de agenda: 0.0001s
+ID: 975, Latência: 0.1166s, Desvio de agenda: 0.0001s
+ID: 976, Latência: 0.1275s, Desvio de agenda: 0.0002s
+ID: 977, Latência: 0.1273s, Desvio de agenda: 0.0005s
+ID: 978, Latência: 0.0389s, Desvio de agenda: 0.0002s
+ID: 979, Latência: 0.0459s, Desvio de agenda: 0.0001s
+ID: 980, Latência: 0.0530s, Desvio de agenda: 0.0001s
+ID: 981, Latência: 0.0622s, Desvio de agenda: 0.0004s
+ID: 982, Latência: 0.0785s, Desvio de agenda: 0.0009s
+ID: 983, Latência: 0.0815s, Desvio de agenda: 0.0002s
+ID: 984, Latência: 0.0864s, Desvio de agenda: 0.0001s
+ID: 985, Latência: 0.0938s, Desvio de agenda: 0.0001s
+ID: 986, Latência: 0.1026s, Desvio de agenda: 0.0003s
+ID: 987, Latência: 0.1146s, Desvio de agenda: 0.0005s
+ID: 988, Latência: 0.0548s, Desvio de agenda: 0.0002s
+ID: 989, Latência: 0.0605s, Desvio de agenda: 0.0001s
+ID: 990, Latência: 0.0744s, Desvio de agenda: 0.0001s
+ID: 991, Latência: 0.0762s, Desvio de agenda: 0.0002s
+ID: 992, Latência: 0.0815s, Desvio de agenda: 0.0006s
+ID: 993, Latência: 0.0540s, Desvio de agenda: 0.0001s
+ID: 994, Latência: 0.0591s, Desvio de agenda: 0.0001s
+ID: 995, Latência: 0.0668s, Desvio de agenda: 0.0001s
+ID: 996, Latência: 0.0721s, Desvio de agenda: 0.0004s
+ID: 997, Latência: 0.0796s, Desvio de agenda: 0.0008s
+ID: 998, Latência: 0.0442s, Desvio de agenda: 0.0002s
+ID: 999, Latência: 0.0500s, Desvio de agenda: 0.0001s
+ID: 1000, Latência: 0.0574s, Desvio de agenda: 0.0001s
+ID: 1002, Latência: 0.0651s, Desvio de agenda: 0.0007s
+ID: 1001, Latência: 0.0752s, Desvio de agenda: 0.0002s
+ID: 1003, Latência: 0.1312s, Desvio de agenda: 0.0001s
+ID: 1004, Latência: 0.1413s, Desvio de agenda: 0.0001s
+ID: 1005, Latência: 0.1432s, Desvio de agenda: 0.0001s
+ID: 1006, Latência: 0.1702s, Desvio de agenda: 0.0002s
+ID: 1007, Latência: 0.1697s, Desvio de agenda: 0.0005s
+ID: 1008, Latência: 0.0517s, Desvio de agenda: 0.0002s
+
+Resultados:
+- Mensagens programadas: 60
+- Mensagens enviadas: 60 (100.0%)
+- Taxa efetiva: 6.07 msg/s
+ID: 1009, Latência: 0.0583s, Desvio de agenda: 0.0001s
+
+Resultados:
+- Mensagens programadas: 60
+- Mensagens enviadas: 60 (100.0%)
+- Taxa efetiva: 6.07 msg/s
+ID: 1010, Latência: 0.0638s, Desvio de agenda: 0.0001s
+
+Resultados:
+- Mensagens programadas: 60
+- Mensagens enviadas: 60 (100.0%)
+- Taxa efetiva: 6.06 msg/s
+ID: 1011, Latência: 0.0730s, Desvio de agenda: 0.0002s
+
+Resultados:
+- Mensagens programadas: 60
+- Mensagens enviadas: 60 (100.0%)
+- Taxa efetiva: 6.06 msg/s
+ID: 1012, Latência: 0.0820s, Desvio de agenda: 0.0007s
+
+Resultados:
+- Mensagens programadas: 60
+- Mensagens enviadas: 60 (100.0%)
+- Taxa efetiva: 6.05 msg/s
+Testando com 40 RPS...
+Testando latência com intervalo de 0.125s por 10s (esperando ~80 mensagens)...
+Testando latência com intervalo de 0.125s por 10s (esperando ~80 mensagens)...
+Testando latência com intervalo de 0.125s por 10s (esperando ~80 mensagens)...
+Testando latência com intervalo de 0.125s por 10s (esperando ~80 mensagens)...
+Testando latência com intervalo de 0.125s por 10s (esperando ~80 mensagens)...
+ID: 1013, Latência: 0.0441s, Desvio de agenda: 0.0003s
+ID: 1016, Latência: 0.0428s, Desvio de agenda: 0.0024s
+ID: 1015, Latência: 0.0583s, Desvio de agenda: 0.0011s
+ID: 1014, Latência: 0.0796s, Desvio de agenda: 0.0018s
+ID: 1017, Latência: 0.0759s, Desvio de agenda: 0.0035s
+ID: 1018, Latência: 0.0424s, Desvio de agenda: 0.0002s
+ID: 1019, Latência: 0.0475s, Desvio de agenda: 0.0010s
+ID: 1021, Latência: 0.0549s, Desvio de agenda: 0.0005s
+ID: 1020, Latência: 0.0620s, Desvio de agenda: 0.0008s
+ID: 1022, Latência: 0.0687s, Desvio de agenda: 0.0028s
+ID: 1023, Latência: 0.0397s, Desvio de agenda: 0.0002s
+ID: 1024, Latência: 0.0453s, Desvio de agenda: 0.0010s
+ID: 1025, Latência: 0.0576s, Desvio de agenda: 0.0009s
+ID: 1026, Latência: 0.0589s, Desvio de agenda: 0.0006s
+ID: 1027, Latência: 0.0670s, Desvio de agenda: 0.0027s
+ID: 1028, Latência: 0.0444s, Desvio de agenda: 0.0002s
+ID: 1029, Latência: 0.0439s, Desvio de agenda: 0.0010s
+ID: 1031, Latência: 0.0540s, Desvio de agenda: 0.0001s
+ID: 1030, Latência: 0.0576s, Desvio de agenda: 0.0009s
+ID: 1032, Latência: 0.0701s, Desvio de agenda: 0.0025s
+ID: 1033, Latência: 0.0374s, Desvio de agenda: 0.0002s
+ID: 1034, Latência: 0.0452s, Desvio de agenda: 0.0011s
+ID: 1035, Latência: 0.0554s, Desvio de agenda: 0.0007s
+ID: 1036, Latência: 0.0631s, Desvio de agenda: 0.0016s
+ID: 1037, Latência: 0.0694s, Desvio de agenda: 0.0025s
+ID: 1038, Latência: 0.0431s, Desvio de agenda: 0.0002s
+ID: 1039, Latência: 0.0488s, Desvio de agenda: 0.0010s
+ID: 1041, Latência: 0.0565s, Desvio de agenda: 0.0002s
+ID: 1040, Latência: 0.0644s, Desvio de agenda: 0.0009s
+ID: 1042, Latência: 0.0711s, Desvio de agenda: 0.0025s
+ID: 1043, Latência: 0.0426s, Desvio de agenda: 0.0002s
+ID: 1044, Latência: 0.0489s, Desvio de agenda: 0.0010s
+ID: 1046, Latência: 0.0577s, Desvio de agenda: 0.0001s
+ID: 1045, Latência: 0.0640s, Desvio de agenda: 0.0019s
+ID: 1047, Latência: 0.0719s, Desvio de agenda: 0.0025s
+ID: 1048, Latência: 0.0368s, Desvio de agenda: 0.0002s
+ID: 1049, Latência: 0.0443s, Desvio de agenda: 0.0010s
+ID: 1051, Latência: 0.0515s, Desvio de agenda: 0.0009s
+ID: 1050, Latência: 0.0610s, Desvio de agenda: 0.0006s
+ID: 1052, Latência: 0.0660s, Desvio de agenda: 0.0028s
+ID: 1053, Latência: 0.1000s, Desvio de agenda: 0.0002s
+ID: 1055, Latência: 0.1051s, Desvio de agenda: 0.0006s
+ID: 1054, Latência: 0.1167s, Desvio de agenda: 0.0010s
+ID: 1056, Latência: 0.1230s, Desvio de agenda: 0.0013s
+ID: 1057, Latência: 0.1552s, Desvio de agenda: 0.0018s
+ID: 1058, Latência: 0.0435s, Desvio de agenda: 0.0001s
+ID: 1059, Latência: 0.1551s, Desvio de agenda: 0.0016s
+ID: 1061, Latência: 0.1581s, Desvio de agenda: 0.0014s
+ID: 1060, Latência: 0.1589s, Desvio de agenda: 0.0043s
+ID: 1062, Latência: 0.1637s, Desvio de agenda: 0.0060s
+ID: 1063, Latência: 0.1020s, Desvio de agenda: 0.0001s
+ID: 1065, Latência: 0.1043s, Desvio de agenda: 0.0009s
+ID: 1064, Latência: 0.1147s, Desvio de agenda: 0.0013s
+ID: 1067, Latência: 0.1423s, Desvio de agenda: 0.0012s
+ID: 1066, Latência: 0.1449s, Desvio de agenda: 0.0031s
+ID: 1068, Latência: 0.1141s, Desvio de agenda: 0.0002s
+ID: 1072, Latência: 0.2140s, Desvio de agenda: 0.0001s
+ID: 1069, Latência: 0.2190s, Desvio de agenda: 0.0010s
+ID: 1071, Latência: 0.2213s, Desvio de agenda: 0.0020s
+ID: 1070, Latência: 0.2228s, Desvio de agenda: 0.0044s
+ID: 1073, Latência: 0.2328s, Desvio de agenda: 0.0001s
+ID: 1074, Latência: 0.2507s, Desvio de agenda: 0.0011s
+ID: 1076, Latência: 0.4073s, Desvio de agenda: 0.0003s
+ID: 1075, Latência: 0.4077s, Desvio de agenda: 0.0003s
+ID: 1078, Latência: 0.2858s, Desvio de agenda: 0.0004s
+ID: 1077, Latência: 0.4060s, Desvio de agenda: 0.0026s
+ID: 1079, Latência: 0.2845s, Desvio de agenda: 0.0012s
+ID: 1082, Latência: 0.3120s, Desvio de agenda: 0.0007s
+ID: 1080, Latência: 0.4943s, Desvio de agenda: 0.0010s
+ID: 1081, Latência: 0.5743s, Desvio de agenda: 0.0006s
+ID: 1083, Latência: 0.6798s, Desvio de agenda: 0.0001s
+ID: 1084, Latência: 0.8574s, Desvio de agenda: 0.0019s
+ID: 1085, Latência: 0.8599s, Desvio de agenda: 0.0021s
+ID: 1086, Latência: 0.8596s, Desvio de agenda: 0.0032s
+ID: 1087, Latência: 0.8698s, Desvio de agenda: 0.0045s
+ID: 1103, Latência: 0.7784s, Desvio de agenda: 0.0004s
+ID: 1105, Latência: 0.8311s, Desvio de agenda: 0.0010s
+ID: 1110, Latência: 0.8574s, Desvio de agenda: 0.0004s
+ID: 1108, Latência: 0.8630s, Desvio de agenda: 0.0004s
+ID: 1113, Latência: 0.7557s, Desvio de agenda: 0.0001s
+ID: 1109, Latência: 0.8804s, Desvio de agenda: 0.0004s
+ID: 1120, Latência: 0.6332s, Desvio de agenda: 0.0023s
+ID: 1118, Latência: 0.6368s, Desvio de agenda: 0.0004s
+ID: 1121, Latência: 0.6346s, Desvio de agenda: 0.0017s
+ID: 1398, Latência: 0.0594s, Desvio de agenda: 0.0001s
+ID: 1399, Latência: 0.0688s, Desvio de agenda: 0.0003s
+ID: 1400, Latência: 0.0992s, Desvio de agenda: 0.0001s
+ID: 1401, Latência: 0.1086s, Desvio de agenda: 0.0003s
+ID: 1360, Latência: 1.1151s, Desvio de agenda: 0.0000s
+ID: 1361, Latência: 1.1257s, Desvio de agenda: 0.0008s
+ID: 1403, Latência: 0.0583s, Desvio de agenda: 0.0001s
+ID: 1404, Latência: 0.0644s, Desvio de agenda: 0.0011s
+
+Resultados:
+- Mensagens programadas: 80
+- Mensagens enviadas: 80 (100.0%)
+- Taxa efetiva: 5.37 msg/s
+
+Resultados:
+- Mensagens programadas: 80
+- Mensagens enviadas: 80 (100.0%)
+- Taxa efetiva: 5.37 msg/s
+
+Resultados:
+- Mensagens programadas: 80
+- Mensagens enviadas: 80 (100.0%)
+- Taxa efetiva: 5.37 msg/s
+
+Resultados:
+Resultados:
+- Mensagens programadas: 80
+- Mensagens enviadas: 80 (100.0%)
+- Taxa efetiva: 5.37 msg/s
+
+- Mensagens programadas: 80
+- Mensagens enviadas: 80 (100.0%)
+- Taxa efetiva: 5.37 msg/s
+Testando com 50 RPS...
+Testando latência com intervalo de 0.1s por 10s (esperando ~100 mensagens)...
+Testando latência com intervalo de 0.1s por 10s (esperando ~100 mensagens)...
+Testando latência com intervalo de 0.1s por 10s (esperando ~100 mensagens)...
+Testando latência com intervalo de 0.1s por 10s (esperando ~100 mensagens)...
+Testando latência com intervalo de 0.1s por 10s (esperando ~100 mensagens)...
+ID: 1498, Latência: 0.0473s, Desvio de agenda: 0.0001s
+ID: 1500, Latência: 0.0554s, Desvio de agenda: 0.0009s
+ID: 1499, Latência: 0.0640s, Desvio de agenda: 0.0008s
+ID: 1449, Latência: 1.0988s, Desvio de agenda: 0.0003s
+ID: 1502, Latência: 0.1248s, Desvio de agenda: 0.0015s
+ID: 1451, Latência: 1.1798s, Desvio de agenda: 0.0017s
+ID: 1452, Latência: 1.1863s, Desvio de agenda: 0.0033s
+ID: 1448, Latência: 1.2150s, Desvio de agenda: 0.0003s
+ID: 1450, Latência: 1.2146s, Desvio de agenda: 0.0004s
+ID: 1826, Latência: 0.0871s, Desvio de agenda: 0.0003s
+ID: 1823, Latência: 0.1022s, Desvio de agenda: 0.0001s
+ID: 1775, Latência: 1.1139s, Desvio de agenda: 0.0111s
+ID: 1824, Latência: 0.1323s, Desvio de agenda: 0.0005s
+ID: 1777, Latência: 1.1316s, Desvio de agenda: 0.0100s
+ID: 1825, Latência: 0.1614s, Desvio de agenda: 0.0028s
+ID: 1773, Latência: 1.1568s, Desvio de agenda: 0.0079s
+ID: 1776, Latência: 1.1534s, Desvio de agenda: 0.0104s
+ID: 1774, Latência: 1.1582s, Desvio de agenda: 0.0078s
+
+Resultados:
+- Mensagens programadas: 100
+- Mensagens enviadas: 101 (101.0%)
+- Taxa efetiva: 6.73 msg/s
+
+Resultados:
+- Mensagens programadas: 100
+- Mensagens enviadas: 101 (101.0%)
+- Taxa efetiva: 6.72 msg/s
+
+Resultados:
+- Mensagens programadas: 100
+- Mensagens enviadas: 101 (101.0%)
+- Taxa efetiva: 6.72 msg/s
+
+Resultados:
+- Mensagens programadas: 100
+- Mensagens enviadas: 101 (101.0%)
+- Taxa efetiva: 6.73 msg/s
+
+Resultados:
+- Mensagens programadas: 100
+- Mensagens enviadas: 101 (101.0%)
+- Taxa efetiva: 6.73 msg/s
+Testando com 60 RPS...
+Testando latência com intervalo de 0.08333333333333333s por 10s (esperando ~120 mensagens)...
+Testando latência com intervalo de 0.08333333333333333s por 10s (esperando ~120 mensagens)...
+Testando latência com intervalo de 0.08333333333333333s por 10s (esperando ~120 mensagens)...
+Testando latência com intervalo de 0.08333333333333333s por 10s (esperando ~120 mensagens)...
+Testando latência com intervalo de 0.08333333333333333s por 10s (esperando ~120 mensagens)...
+ID: 1918, Latência: 0.0600s, Desvio de agenda: 0.0004s
+ID: 1919, Latência: 0.0724s, Desvio de agenda: 0.0003s
+ID: 1920, Latência: 0.0725s, Desvio de agenda: 0.0002s
+ID: 1921, Latência: 0.0836s, Desvio de agenda: 0.0070s
+ID: 1922, Latência: 0.1252s, Desvio de agenda: 0.0071s
+ID: 1923, Latência: 0.0627s, Desvio de agenda: 0.0001s
+ID: 1924, Latência: 0.0756s, Desvio de agenda: 0.0006s
+ID: 1926, Latência: 0.0730s, Desvio de agenda: 0.0010s
+ID: 1925, Latência: 0.0900s, Desvio de agenda: 0.0001s
+ID: 1927, Latência: 0.1364s, Desvio de agenda: 0.0017s
+ID: 1928, Latência: 0.0652s, Desvio de agenda: 0.0001s
+ID: 1929, Latência: 0.0761s, Desvio de agenda: 0.0004s
+ID: 1930, Latência: 0.0895s, Desvio de agenda: 0.0003s
+ID: 1931, Latência: 0.1469s, Desvio de agenda: 0.0017s
+ID: 1932, Latência: 0.1496s, Desvio de agenda: 0.0027s
+ID: 1936, Latência: 0.0703s, Desvio de agenda: 0.0009s
+ID: 1933, Latência: 0.0751s, Desvio de agenda: 0.0001s
+ID: 1934, Latência: 0.0737s, Desvio de agenda: 0.0011s
+ID: 1935, Latência: 0.0755s, Desvio de agenda: 0.0008s
+ID: 1937, Latência: 0.1353s, Desvio de agenda: 0.0036s
+ID: 1938, Latência: 0.0687s, Desvio de agenda: 0.0001s
+ID: 1939, Latência: 0.0795s, Desvio de agenda: 0.0011s
+ID: 1941, Latência: 0.0829s, Desvio de agenda: 0.0007s
+ID: 1940, Latência: 0.1303s, Desvio de agenda: 0.0006s
+ID: 1942, Latência: 0.1364s, Desvio de agenda: 0.0028s
+ID: 1943, Latência: 0.0674s, Desvio de agenda: 0.0004s
+ID: 1945, Latência: 0.0647s, Desvio de agenda: 0.0107s
+ID: 1944, Latência: 0.0772s, Desvio de agenda: 0.0113s
+ID: 1946, Latência: 0.1306s, Desvio de agenda: 0.0060s
+ID: 1947, Latência: 0.1278s, Desvio de agenda: 0.0086s
+ID: 1948, Latência: 0.0762s, Desvio de agenda: 0.0003s
+ID: 1949, Latência: 0.0760s, Desvio de agenda: 0.0005s
+ID: 1950, Latência: 0.0881s, Desvio de agenda: 0.0001s
+ID: 1952, Latência: 0.1288s, Desvio de agenda: 0.0002s
+ID: 1951, Latência: 0.1416s, Desvio de agenda: 0.0008s
+ID: 1953, Latência: 0.0723s, Desvio de agenda: 0.0001s
+ID: 1954, Latência: 0.0732s, Desvio de agenda: 0.0005s
+ID: 1955, Latência: 0.0910s, Desvio de agenda: 0.0002s
+ID: 1956, Latência: 0.1356s, Desvio de agenda: 0.0015s
+ID: 1957, Latência: 0.1412s, Desvio de agenda: 0.0011s
+ID: 1958, Latência: 0.0668s, Desvio de agenda: 0.0001s
+ID: 1960, Latência: 0.0828s, Desvio de agenda: 0.0006s
+ID: 1959, Latência: 0.0896s, Desvio de agenda: 0.0011s
+ID: 1961, Latência: 0.1370s, Desvio de agenda: 0.0002s
+ID: 1962, Latência: 0.1368s, Desvio de agenda: 0.0005s
+ID: 1963, Latência: 0.0686s, Desvio de agenda: 0.0001s
+ID: 1965, Latência: 0.0756s, Desvio de agenda: 0.0017s
+ID: 1966, Latência: 0.1091s, Desvio de agenda: 0.0002s
+ID: 1967, Latência: 0.1357s, Desvio de agenda: 0.0027s
+ID: 1964, Latência: 0.1404s, Desvio de agenda: 0.0011s
+ID: 1968, Latência: 0.0718s, Desvio de agenda: 0.0001s
+ID: 1969, Latência: 0.0797s, Desvio de agenda: 0.0011s
+ID: 1970, Latência: 0.1069s, Desvio de agenda: 0.0004s
+ID: 1971, Latência: 0.1431s, Desvio de agenda: 0.0009s
+ID: 1972, Latência: 0.1398s, Desvio de agenda: 0.0035s
+ID: 1973, Latência: 0.0747s, Desvio de agenda: 0.0001s
+ID: 1974, Latência: 0.0852s, Desvio de agenda: 0.0011s
+ID: 1975, Latência: 0.1111s, Desvio de agenda: 0.0006s
+ID: 1976, Latência: 0.1346s, Desvio de agenda: 0.0005s
+ID: 1977, Latência: 0.1395s, Desvio de agenda: 0.0026s
+ID: 1978, Latência: 0.0719s, Desvio de agenda: 0.0002s
+ID: 1979, Latência: 0.0821s, Desvio de agenda: 0.0030s
+ID: 1980, Latência: 0.0938s, Desvio de agenda: 0.0004s
+ID: 1981, Latência: 0.1288s, Desvio de agenda: 0.0036s
+ID: 1982, Latência: 0.1323s, Desvio de agenda: 0.0046s
+ID: 1983, Latência: 0.0742s, Desvio de agenda: 0.0002s
+ID: 1986, Latência: 0.0782s, Desvio de agenda: 0.0012s
+ID: 1984, Latência: 0.1105s, Desvio de agenda: 0.0020s
+ID: 1985, Latência: 0.1295s, Desvio de agenda: 0.0031s
+ID: 1987, Latência: 0.1366s, Desvio de agenda: 0.0018s
+ID: 1988, Latência: 0.0700s, Desvio de agenda: 0.0001s
+ID: 1989, Latência: 0.0774s, Desvio de agenda: 0.0012s
+ID: 1990, Latência: 0.0886s, Desvio de agenda: 0.0005s
+ID: 1992, Latência: 0.1301s, Desvio de agenda: 0.0016s
+ID: 1991, Latência: 0.1360s, Desvio de agenda: 0.0020s
+ID: 1997, Latência: 0.0651s, Desvio de agenda: 0.0022s
+ID: 1993, Latência: 0.0791s, Desvio de agenda: 0.0001s
+ID: 1994, Latência: 0.0888s, Desvio de agenda: 0.0011s
+ID: 1995, Latência: 0.1266s, Desvio de agenda: 0.0003s
+ID: 1996, Latência: 0.1416s, Desvio de agenda: 0.0012s
+ID: 1998, Latência: 0.0768s, Desvio de agenda: 0.0002s
+ID: 1999, Latência: 0.0754s, Desvio de agenda: 0.0012s
+ID: 2001, Latência: 0.0860s, Desvio de agenda: 0.0008s
+ID: 2000, Latência: 0.1327s, Desvio de agenda: 0.0004s
+ID: 2002, Latência: 0.1384s, Desvio de agenda: 0.0025s
+ID: 2003, Latência: 0.0704s, Desvio de agenda: 0.0001s
+ID: 2004, Latência: 0.0768s, Desvio de agenda: 0.0011s
+ID: 2005, Latência: 0.0847s, Desvio de agenda: 0.0004s
+ID: 2006, Latência: 0.1272s, Desvio de agenda: 0.0004s
+ID: 2007, Latência: 0.1383s, Desvio de agenda: 0.0028s
+ID: 2008, Latência: 0.0773s, Desvio de agenda: 0.0002s
+ID: 2009, Latência: 0.0757s, Desvio de agenda: 0.0014s
+ID: 2010, Latência: 0.0846s, Desvio de agenda: 0.0014s
+ID: 2012, Latência: 0.1238s, Desvio de agenda: 0.0028s
+ID: 2011, Latência: 0.1242s, Desvio de agenda: 0.0033s
+ID: 2013, Latência: 0.0580s, Desvio de agenda: 0.0001s
+ID: 2014, Latência: 0.0645s, Desvio de agenda: 0.0012s
+ID: 2015, Latência: 0.0761s, Desvio de agenda: 0.0005s
+ID: 2017, Latência: 0.0881s, Desvio de agenda: 0.0019s
+ID: 2016, Latência: 0.1344s, Desvio de agenda: 0.0021s
+ID: 2019, Latência: 0.0593s, Desvio de agenda: 0.0014s
+ID: 2018, Latência: 0.0613s, Desvio de agenda: 0.0002s
+ID: 2020, Latência: 0.0846s, Desvio de agenda: 0.0006s
+ID: 2021, Latência: 0.1104s, Desvio de agenda: 0.0015s
+ID: 2022, Latência: 0.1386s, Desvio de agenda: 0.0041s
+ID: 2023, Latência: 0.0702s, Desvio de agenda: 0.0002s
+ID: 2024, Latência: 0.0810s, Desvio de agenda: 0.0016s
+ID: 2025, Latência: 0.0805s, Desvio de agenda: 0.0023s
+ID: 2026, Latência: 0.1272s, Desvio de agenda: 0.0039s
+ID: 2027, Latência: 0.1432s, Desvio de agenda: 0.0012s
+ID: 2028, Latência: 0.0675s, Desvio de agenda: 0.0001s
+ID: 2032, Latência: 0.0887s, Desvio de agenda: 0.0005s
+ID: 2029, Latência: 0.0906s, Desvio de agenda: 0.0017s
+ID: 2030, Latência: 0.1330s, Desvio de agenda: 0.0012s
+ID: 2031, Latência: 0.1397s, Desvio de agenda: 0.0040s
+ID: 2033, Latência: 0.0756s, Desvio de agenda: 0.0002s
+ID: 2034, Latência: 0.0854s, Desvio de agenda: 0.0012s
+ID: 2036, Latência: 0.1043s, Desvio de agenda: 0.0008s
+ID: 2037, Latência: 0.1321s, Desvio de agenda: 0.0017s
+ID: 2035, Latência: 0.1451s, Desvio de agenda: 0.0005s
+ID: 2038, Latência: 0.0742s, Desvio de agenda: 0.0001s
+ID: 2039, Latência: 0.0819s, Desvio de agenda: 0.0016s
+ID: 2040, Latência: 0.1160s, Desvio de agenda: 0.0012s
+ID: 2041, Latência: 0.1332s, Desvio de agenda: 0.0007s
+ID: 2042, Latência: 0.1422s, Desvio de agenda: 0.0034s
+ID: 2043, Latência: 0.0677s, Desvio de agenda: 0.0008s
+ID: 2044, Latência: 0.0801s, Desvio de agenda: 0.0006s
+ID: 2045, Latência: 0.1110s, Desvio de agenda: 0.0017s
+ID: 2046, Latência: 0.1325s, Desvio de agenda: 0.0013s
+ID: 2047, Latência: 0.1332s, Desvio de agenda: 0.0037s
+ID: 2049, Latência: 0.0793s, Desvio de agenda: 0.0004s
+ID: 2048, Latência: 0.0804s, Desvio de agenda: 0.0001s
+ID: 2050, Latência: 0.1004s, Desvio de agenda: 0.0001s
+ID: 2051, Latência: 0.1350s, Desvio de agenda: 0.0011s
+ID: 2052, Latência: 0.1447s, Desvio de agenda: 0.0012s
+ID: 2053, Latência: 0.0752s, Desvio de agenda: 0.0001s
+ID: 2054, Latência: 0.0863s, Desvio de agenda: 0.0013s
+ID: 2055, Latência: 0.1016s, Desvio de agenda: 0.0011s
+ID: 2056, Latência: 0.1384s, Desvio de agenda: 0.0007s
+ID: 2057, Latência: 0.1484s, Desvio de agenda: 0.0035s
+ID: 2058, Latência: 0.0820s, Desvio de agenda: 0.0001s
+ID: 2059, Latência: 0.0861s, Desvio de agenda: 0.0011s
+ID: 2061, Latência: 0.1357s, Desvio de agenda: 0.0003s
+ID: 2060, Latência: 0.1339s, Desvio de agenda: 0.0021s
+ID: 2062, Latência: 0.1353s, Desvio de agenda: 0.0033s
+ID: 2063, Latência: 0.0907s, Desvio de agenda: 0.0001s
+ID: 2064, Latência: 0.0911s, Desvio de agenda: 0.0013s
+ID: 2065, Latência: 0.1332s, Desvio de agenda: 0.0017s
+ID: 2066, Latência: 0.1476s, Desvio de agenda: 0.0033s
+ID: 2067, Latência: 0.1498s, Desvio de agenda: 0.0004s
+ID: 2068, Latência: 0.0923s, Desvio de agenda: 0.0002s
+ID: 2069, Latência: 0.1164s, Desvio de agenda: 0.0017s
+ID: 2070, Latência: 0.1322s, Desvio de agenda: 0.0013s
+ID: 2072, Latência: 0.1432s, Desvio de agenda: 0.0002s
+ID: 2071, Latência: 0.1487s, Desvio de agenda: 0.0043s
+ID: 2073, Latência: 0.0835s, Desvio de agenda: 0.0001s
+ID: 2074, Latência: 0.1012s, Desvio de agenda: 0.0013s
+ID: 2076, Latência: 0.1341s, Desvio de agenda: 0.0005s
+ID: 2075, Latência: 0.1426s, Desvio de agenda: 0.0022s
+ID: 2077, Latência: 0.1519s, Desvio de agenda: 0.0029s
+ID: 2078, Latência: 0.0818s, Desvio de agenda: 0.0004s
+ID: 2079, Latência: 0.0978s, Desvio de agenda: 0.0014s
+ID: 2080, Latência: 0.0972s, Desvio de agenda: 0.0005s
+ID: 2081, Latência: 0.1320s, Desvio de agenda: 0.0009s
+ID: 2082, Latência: 0.1495s, Desvio de agenda: 0.0024s
+ID: 2083, Latência: 0.0823s, Desvio de agenda: 0.0002s
+ID: 2086, Latência: 0.0890s, Desvio de agenda: 0.0003s
+ID: 2084, Latência: 0.1301s, Desvio de agenda: 0.0011s
+ID: 2085, Latência: 0.1307s, Desvio de agenda: 0.0021s
+ID: 2087, Latência: 0.1470s, Desvio de agenda: 0.0028s
+ID: 2088, Latência: 0.0804s, Desvio de agenda: 0.0001s
+ID: 2089, Latência: 0.0964s, Desvio de agenda: 0.0011s
+ID: 2090, Latência: 0.1296s, Desvio de agenda: 0.0002s
+ID: 2091, Latência: 0.1383s, Desvio de agenda: 0.0018s
+ID: 2092, Latência: 0.1443s, Desvio de agenda: 0.0024s
+ID: 2093, Latência: 0.0778s, Desvio de agenda: 0.0001s
+ID: 2094, Latência: 0.0928s, Desvio de agenda: 0.0013s
+ID: 2095, Latência: 0.1270s, Desvio de agenda: 0.0010s
+ID: 2096, Latência: 0.1484s, Desvio de agenda: 0.0009s
+ID: 2097, Latência: 0.1509s, Desvio de agenda: 0.0029s
+ID: 2098, Latência: 0.0741s, Desvio de agenda: 0.0001s
+ID: 2099, Latência: 0.0803s, Desvio de agenda: 0.0011s
+ID: 2101, Latência: 0.1386s, Desvio de agenda: 0.0005s
+ID: 2100, Latência: 0.1390s, Desvio de agenda: 0.0005s
+ID: 2102, Latência: 0.1467s, Desvio de agenda: 0.0025s
+ID: 2103, Latência: 0.0795s, Desvio de agenda: 0.0001s
+ID: 2104, Latência: 0.0897s, Desvio de agenda: 0.0011s
+ID: 2106, Latência: 0.1369s, Desvio de agenda: 0.0007s
+ID: 2105, Latência: 0.1374s, Desvio de agenda: 0.0006s
+ID: 2107, Latência: 0.1457s, Desvio de agenda: 0.0029s
+ID: 2108, Latência: 0.0815s, Desvio de agenda: 0.0001s
+ID: 2109, Latência: 0.0913s, Desvio de agenda: 0.0011s
+ID: 2488, Latência: 0.0620s, Desvio de agenda: 0.0001s
+ID: 2491, Latência: 0.0751s, Desvio de agenda: 0.0009s
+ID: 2489, Latência: 0.0866s, Desvio de agenda: 0.0014s
+ID: 2490, Latência: 0.1273s, Desvio de agenda: 0.0009s
+ID: 2492, Latência: 0.1370s, Desvio de agenda: 0.0023s
+ID: 2379, Latência: 1.1470s, Desvio de agenda: 0.8416s
+ID: 2378, Latência: 1.1531s, Desvio de agenda: 0.8422s
+ID: 2493, Latência: 0.1490s, Desvio de agenda: 0.0001s
+ID: 2494, Latência: 0.1759s, Desvio de agenda: 0.0011s
+ID: 2384, Latência: 1.1738s, Desvio de agenda: 0.8403s
+ID: 2498, Latência: 0.1589s, Desvio de agenda: 0.0001s
+ID: 2249, Latência: 4.3382s, Desvio de agenda: 0.0009s
+ID: 2244, Latência: 4.4230s, Desvio de agenda: 0.0005s
+ID: 2247, Latência: 4.4585s, Desvio de agenda: 0.0049s
+ID: 2243, Latência: 4.4678s, Desvio de agenda: 0.0003s
+ID: 2507, Latência: 0.1287s, Desvio de agenda: 0.0033s
+ID: 2397, Latência: 1.1235s, Desvio de agenda: 0.8433s
+
+
+Resultados:
+- Mensagens programadas: 120
+- Mensagens enviadas: 121 (100.8%)
+- Taxa efetiva: 8.06 msg/s
+
+Resultados:
+- Mensagens programadas: 120
+- Mensagens enviadas: 121 (100.8%)
+- Taxa efetiva: 8.06 msg/s
+
+Resultados:
+- Mensagens programadas: 120
+- Mensagens enviadas: 121 (100.8%)
+- Taxa efetiva: 8.06 msg/s
+
+Resultados:
+- Mensagens programadas: 120
+- Mensagens enviadas: 121 (100.8%)
+- Taxa efetiva: 8.06 msg/s
+
+Resultados:
+- Mensagens programadas: 120
+- Mensagens enviadas: 121 (100.8%)
+- Taxa efetiva: 8.06 msg/s
+Testando com 70 RPS...
+Testando latência com intervalo de 0.07142857142857142s por 10s (esperando ~140 mensagens)...
+Testando latência com intervalo de 0.07142857142857142s por 10s (esperando ~140 mensagens)...
+Testando latência com intervalo de 0.07142857142857142s por 10s (esperando ~140 mensagens)...
+Testando latência com intervalo de 0.07142857142857142s por 10s (esperando ~140 mensagens)...
+Testando latência com intervalo de 0.07142857142857142s por 10s (esperando ~140 mensagens)...
+ID: 2564, Latência: 1.1203s, Desvio de agenda: 0.0021s
+ID: 2567, Latência: 1.1652s, Desvio de agenda: 0.0059s
+ID: 2566, Latência: 1.1724s, Desvio de agenda: 0.0045s
+ID: 3085, Latência: 0.0676s, Desvio de agenda: 0.0011s
+ID: 3084, Latência: 0.0849s, Desvio de agenda: 0.0009s
+ID: 3083, Latência: 0.1087s, Desvio de agenda: 0.0001s
+ID: 3086, Latência: 0.1114s, Desvio de agenda: 0.0021s
+ID: 3087, Latência: 0.1276s, Desvio de agenda: 0.0017s
+ID: 2911, Latência: 1.1281s, Desvio de agenda: 1.4426s
+ID: 2919, Latência: 1.1562s, Desvio de agenda: 1.4391s
+ID: 2917, Latência: 1.1701s, Desvio de agenda: 1.4427s
+ID: 3090, Latência: 0.1181s, Desvio de agenda: 0.0040s
+ID: 3093, Latência: 0.0579s, Desvio de agenda: 0.0001s
+ID: 3098, Latência: 0.0472s, Desvio de agenda: 0.0001s
+ID: 3101, Latência: 0.0579s, Desvio de agenda: 0.0042s
+ID: 2810, Latência: 4.2610s, Desvio de agenda: 0.0038s
+ID: 2878, Latência: 2.1894s, Desvio de agenda: 1.1498s
+ID: 2879, Latência: 2.1857s, Desvio de agenda: 1.1518s
+ID: 2811, Latência: 4.2623s, Desvio de agenda: 0.0046s
+ID: 2847, Latência: 3.2585s, Desvio de agenda: 0.4387s
+ID: 2846, Latência: 3.2557s, Desvio de agenda: 0.5105s
+ID: 2875, Latência: 2.2993s, Desvio de agenda: 1.0117s
+
+Resultados:
+- Mensagens programadas: 140
+- Mensagens enviadas: 141 (100.7%)
+- Taxa efetiva: 9.44 msg/s
+
+Resultados:
+- Mensagens programadas: 140
+- Mensagens enviadas: 141 (100.7%)
+- Taxa efetiva: 9.43 msg/s
+
+Resultados:
+- Mensagens programadas: 140
+- Mensagens enviadas: 141 (100.7%)
+- Taxa efetiva: 9.43 msg/s
+
+Resultados:
+- Mensagens programadas: 140
+- Mensagens enviadas: 141 (100.7%)
+- Taxa efetiva: 9.39 msg/s
+
+Resultados:
+- Mensagens programadas: 140
+- Mensagens enviadas: 141 (100.7%)
+- Taxa efetiva: 9.39 msg/s
+❌ Mensagens com falha: 1874
+✅ Cenário scalability concluído.
+=========================================
